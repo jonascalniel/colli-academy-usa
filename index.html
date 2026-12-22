@@ -10,7 +10,12 @@
 <meta property="og:title" content="Colli Academy USA — Resy Evolution® by Dr. Aline Colli">
 <meta property="og:description" content="Brazilian excellence in aesthetic dentistry, coming to the United States. In-person training for dentists of all nationalities, planned for Florida.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/aline-hero.jpg">
+<meta property="og:image" content="https://colliacademyusa.com/assets/aline-hero.jpg?v=20261222b">
+<meta property="og:image:width" content="933">
+<meta property="og:image:height" content="1400">
+<meta property="og:image:alt" content="Dr. Aline Colli, founder of Colli Academy">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://colliacademyusa.com/assets/aline-hero.jpg?v=20261222b">
 <link rel="icon" href="assets/favicon.png">
 <title>Colli Academy USA — Resy Evolution® by Dr. Aline Colli</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -72,7 +77,10 @@ header{position:sticky;top:0;z-index:50;background:rgba(0,9,37,.94);backdrop-fil
 .hero-note{margin-top:22px;font-size:.88rem;color:#9aa3c4}
 .hero-note a{color:var(--gold2);font-weight:700;text-decoration:none}
 .hero-img{position:relative;min-height:460px}
-.hero-img>img,.hero-img>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.hero-img>img,.hero-img>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.hero-slide{opacity:0;transform:scale(1.05);transition:opacity 1.2s ease,transform 6s ease}
+.hero-slide.on{opacity:1;transform:scale(1)}
+.hs1{object-position:center 40%}.hs2{object-position:center 6%}.hs3{object-position:center 28%}.hs4{object-position:62% 30%}
 .hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--navy) 0%,transparent 30%),linear-gradient(0deg,rgba(0,9,37,.55),transparent 42%)}
 .hero-badge{position:absolute;z-index:2;left:30px;bottom:30px;background:rgba(0,9,37,.85);backdrop-filter:blur(8px);
   border:1px solid #3d4670;border-radius:16px;padding:16px 20px;max-width:340px}
@@ -111,6 +119,9 @@ header{position:sticky;top:0;z-index:50;background:rgba(0,9,37,.94);backdrop-fil
 .pillar span{font-size:.87rem;color:#b9c0dc}
 .method-photos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .method-photos img{border-radius:16px;height:100%;width:100%;object-fit:cover}
+.method-photos .tall{object-position:62% center}
+.method-photos .half{object-position:center 30%}
+.method-photos .half.lecture{object-position:center 10%}
 .method-photos .tall{grid-row:span 2;min-height:520px}
 .method-photos .half{min-height:252px}
 /* results */
@@ -118,6 +129,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(0,9,37,.94);backdrop-fil
 .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .gallery figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff}
 .gallery img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform .6s ease}
+.gallery img.cert{object-position:center 18%}
 .gallery figure:hover img{transform:scale(1.04)}
 .gallery figcaption{padding:13px 16px;font-size:.82rem;font-weight:700;letter-spacing:.03em}
 .gallery figcaption span{display:block;font-weight:500;color:var(--muted)}
@@ -127,7 +139,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(0,9,37,.94);backdrop-fil
 .testimonials .lead{color:#c6cbe4}
 .testi-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;max-width:860px;margin:0 auto}
 .testi{background:#0a1233;border:1px solid #2a3468;border-radius:var(--radius);overflow:hidden}
-.testi video{width:100%;aspect-ratio:9/13;object-fit:cover;display:block;background:#000}
+.testi video{width:100%;aspect-ratio:9/13;object-fit:cover;object-position:center 18%;display:block;background:#000}
 .testi .cap{padding:18px 20px}
 .testi .cap b{font-family:"Cormorant Garamond",serif;font-size:1.4rem;color:var(--gold2);display:block;line-height:1.15}
 .testi .cap span{font-size:.87rem;color:#b9c0dc}
@@ -135,7 +147,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(0,9,37,.94);backdrop-fil
 /* founder */
 .founder{background:var(--paper2)}
 .founder-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center}
-.founder .photo-frame img{aspect-ratio:4/5}
+.founder .photo-frame img{aspect-ratio:4/5;object-position:center 4%}
 .cred{list-style:none;padding:0;margin:26px 0}
 .cred li{padding:13px 0 13px 36px;position:relative;border-top:1px solid var(--line)}
 .cred li::before{content:"◆";position:absolute;left:6px;top:16px;color:var(--gold);font-size:.72rem}
@@ -162,6 +174,9 @@ header{position:sticky;top:0;z-index:50;background:rgba(0,9,37,.94);backdrop-fil
 .program.flagship{border-color:var(--gold);box-shadow:0 24px 50px -30px rgba(196,160,24,.6)}
 .program .ph{height:200px;overflow:hidden;position:relative}
 .program .ph img{width:100%;height:100%;object-fit:cover}
+.program .ph img.ph-hands{object-position:center 42%}
+.program .ph img.ph-smile{object-position:center 16%}
+.program .ph img.ph-lecture{object-position:center 12%}
 .tag{position:absolute;top:14px;left:14px;background:var(--navy);color:var(--gold2);font-size:.66rem;font-weight:800;
   letter-spacing:.16em;text-transform:uppercase;padding:7px 12px;border-radius:999px}
 .program .body{padding:26px;display:flex;flex-direction:column;flex:1}
@@ -217,8 +232,12 @@ footer p{font-size:.88rem;margin:10px 0 0;max-width:340px}
   section{padding:64px 0}
   .hero-grid{grid-template-columns:1fr;min-height:0}
   .hero-copy{padding:58px 22px 46px}
-  .hero-img{min-height:440px}
-  .hero-img::after{background:linear-gradient(180deg,var(--navy) 0%,transparent 20%),linear-gradient(0deg,rgba(0,9,37,.55),transparent 42%)}
+  .hero-img{min-height:540px}
+  .hero-img::after{background:linear-gradient(180deg,var(--navy) 0%,transparent 14%),linear-gradient(0deg,rgba(0,9,37,.45),transparent 34%)}
+  .hs1{object-position:center 44%}.hs2{object-position:center 4%}.hs3{object-position:center 24%}.hs4{object-position:62% 24%}
+  .hero-badge{left:14px;right:14px;bottom:14px;max-width:none;padding:12px 16px}
+  .hero-badge b{font-size:1.25rem}
+  .hero-badge p{font-size:.8rem}
   .about-grid,.method-grid,.founder-grid,.interest-grid{grid-template-columns:1fr;gap:40px}
   .programs{grid-template-columns:1fr}
   .gallery{grid-template-columns:1fr 1fr}
@@ -293,7 +312,10 @@ footer p{font-size:.88rem;margin:10px 0 0;max-width:340px}
       <p class="hero-note"><span data-i18n="hero_phone_label">U.S. phone</span>: <a href="tel:+13213570048">+1 (321) 357-0048</a> · <span data-i18n="hero_langs">Training planned in English, Portuguese and Spanish</span></p>
     </div>
     <div class="hero-img">
-      <img id="hero-photo" src="assets/aline-hero.jpg" alt="Dr. Aline Colli, founder of Colli Academy and creator of Resy Evolution" fetchpriority="high">
+      <img id="hero-photo" class="hero-slide hs1 on" src="assets/aline-hero.jpg?v=20261222b" alt="Dr. Aline Colli, founder of Colli Academy and creator of Resy Evolution" fetchpriority="high">
+      <img class="hero-slide hs2" src="assets/aline-portrait.jpg" alt="" aria-hidden="true" loading="lazy">
+      <img class="hero-slide hs3" src="assets/smile-result.jpg" alt="" aria-hidden="true" loading="lazy">
+      <img class="hero-slide hs4" src="assets/hands-on-training.jpg" alt="" aria-hidden="true" loading="lazy">
       <div class="hero-badge">
         <b>Dr. Aline Colli</b>
         <p data-i18n="hero_badge">Founder of Colli Academy and creator of Resy Evolution® — a signature technique built on naturalness, facial biotype, minimal invasiveness and durability.</p>
@@ -356,7 +378,7 @@ footer p{font-size:.88rem;margin:10px 0 0;max-width:340px}
     <div class="method-photos reveal">
       <img class="tall" src="assets/hands-on-training.jpg" alt="Dr. Aline Colli guiding a student during hands-on practice on a dental model">
       <img class="half" src="assets/smile-result.jpg" alt="Close-up of a natural smile created with the Resy Evolution technique">
-      <img class="half" src="assets/lecture.jpg" alt="Dr. Aline Colli lecturing to a Colli Academy class">
+      <img class="half lecture" src="assets/lecture.jpg" alt="Dr. Aline Colli lecturing to a Colli Academy class">
     </div>
   </div>
 </section>
@@ -377,7 +399,7 @@ footer p{font-size:.88rem;margin:10px 0 0;max-width:340px}
       <figure><img src="assets/before-after-3.jpg" alt="Before and after natural smile enhancement"><figcaption><span data-i18n="case_label3">Before / After</span><span data-i18n="case3">Natural smile enhancement</span></figcaption></figure>
       <figure><img src="assets/case-technique-1.jpg" alt="Step-by-step composite veneer technique sequence"><figcaption><span data-i18n="case_label5">Technique</span><span data-i18n="case5">Resy Evolution® step by step</span></figcaption></figure>
       <figure><img src="assets/case-smile-2.jpg" alt="Natural smile result with composite veneers"><figcaption><span data-i18n="case_label6">Smile result</span><span data-i18n="case6">Naturalness and translucency</span></figcaption></figure>
-      <figure><img src="assets/certificate.jpg" alt="Dr. Aline Colli presenting a Colli Academy certificate to a graduating dentist"><figcaption><span data-i18n="case_label4">Colli Academy</span><span data-i18n="case4">Certifying a new Resy Evolution® dentist</span></figcaption></figure>
+      <figure><img class="cert" src="assets/certificate.jpg" alt="Dr. Aline Colli presenting a Colli Academy certificate to a graduating dentist"><figcaption><span data-i18n="case_label4">Colli Academy</span><span data-i18n="case4">Certifying a new Resy Evolution® dentist</span></figcaption></figure>
     </div>
     <p class="disclaimer" data-i18n="results_disclaimer">Cases shown were treated in Brazil. Individual results vary according to each patient's clinical condition; images are educational and do not guarantee identical outcomes.</p>
   </div>
@@ -524,7 +546,7 @@ footer p{font-size:.88rem;margin:10px 0 0;max-width:340px}
     </div>
     <div class="programs reveal">
       <article class="program flagship">
-        <div class="ph"><img src="assets/hands-on-training.jpg" alt="Hands-on composite veneer training on a model"><span class="tag" data-i18n="tag_flag">Flagship · Planned</span></div>
+        <div class="ph"><img class="ph-hands" src="assets/hands-on-training.jpg" alt="Hands-on composite veneer training on a model"><span class="tag" data-i18n="tag_flag">Flagship · Planned</span></div>
         <div class="body">
           <h3>Resy Evolution®</h3>
           <p data-i18n="pr1_p">The signature immersion: premium stratified composite veneers, from case selection and smile planning to stratification, finishing and longevity.</p>
@@ -537,7 +559,7 @@ footer p{font-size:.88rem;margin:10px 0 0;max-width:340px}
         </div>
       </article>
       <article class="program">
-        <div class="ph"><img src="assets/smile-result.jpg" alt="Natural smile design result"><span class="tag" data-i18n="tag_planned">Planned</span></div>
+        <div class="ph"><img class="ph-smile" src="assets/smile-result.jpg" alt="Natural smile design result"><span class="tag" data-i18n="tag_planned">Planned</span></div>
         <div class="body">
           <h3 data-i18n="pr2_h">Smile Design &amp; Porcelain</h3>
           <p data-i18n="pr2_p">When resin ends and porcelain begins: digital planning, case selection and the workflow for predictable, high-end smile makeovers.</p>
@@ -550,7 +572,7 @@ footer p{font-size:.88rem;margin:10px 0 0;max-width:340px}
         </div>
       </article>
       <article class="program">
-        <div class="ph"><img src="assets/lecture.jpg" alt="Dr. Aline Colli teaching a classroom of dentists"><span class="tag" data-i18n="tag_planned2">Planned</span></div>
+        <div class="ph"><img class="ph-lecture" src="assets/lecture.jpg" alt="Dr. Aline Colli teaching a classroom of dentists"><span class="tag" data-i18n="tag_planned2">Planned</span></div>
         <div class="body">
           <h3 data-i18n="pr3_h">Aesthetic Practice &amp; Patient Experience</h3>
           <p data-i18n="pr3_p">The full-face view behind the smile — and the consultation, positioning and patient-experience standards of a premium aesthetic practice.</p>
@@ -955,6 +977,18 @@ function setLang(l){
 document.querySelectorAll(".lang button").forEach(function(b){
   b.addEventListener("click", function(){ setLang(b.getAttribute("data-lang")); });
 });
+
+// Hero slideshow: photo-to-photo crossfade, black-outfit portrait first
+(function(){
+  var slides = document.querySelectorAll(".hero-slide");
+  if (slides.length < 2 || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var i = 0;
+  setInterval(function(){
+    slides[i].classList.remove("on");
+    i = (i + 1) % slides.length;
+    slides[i].classList.add("on");
+  }, 4500);
+})();
 
 if (window.matchMedia("(prefers-reduced-motion: reduce)").matches){
   var film = document.getElementById("hero-film");
