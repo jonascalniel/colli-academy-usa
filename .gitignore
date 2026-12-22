@@ -1,0 +1,5 @@
+.harness/
+.space-build*/
+audits/
+node_modules/
+.env*

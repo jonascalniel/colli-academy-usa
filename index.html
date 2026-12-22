@@ -1,0 +1,886 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Colli Academy USA — the U.S. presence of Colli Academy, the Brazilian aesthetic dentistry training institute founded by Dr. Aline Colli, creator of the Resy Evolution® technique. In-person training for dentists planned for Orlando and Miami, Florida. Join the interest list.">
+<meta property="og:title" content="Colli Academy USA — Resy Evolution® by Dr. Aline Colli">
+<meta property="og:description" content="Brazilian excellence in aesthetic dentistry, coming to the United States. In-person training for dentists of all nationalities, planned for Florida.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/aline-hero.jpg">
+<link rel="icon" href="assets/favicon.png">
+<title>Colli Academy USA — Resy Evolution® by Dr. Aline Colli</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#000925; --navy2:#0a1233; --gold:#c4a018; --gold2:#e6c65c; --sand:#e1dab8;
+  --paper:#f8f5ee; --paper2:#efe9da; --ink:#131a33; --muted:#5b6076; --line:#ddd3ba;
+  --radius:20px; --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Montserrat,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+h2{font-size:clamp(2.1rem,4.6vw,3.3rem)}
+h2 em,h1 em{font-style:italic;color:var(--gold)}
+.eyebrow{font-size:.72rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin:0 0 14px}
+.lead{color:var(--muted);font-size:1.05rem;max-width:660px}
+section{padding:92px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:13px 28px;border-radius:999px;
+  font-weight:700;font-size:.93rem;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:filter .2s,border-color .2s,background .2s}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1d1602}
+.btn-gold:hover{filter:brightness(1.08)}
+.btn-ghost{border-color:#3d4670;color:#f3ecd9;background:transparent}
+.btn-ghost:hover{border-color:var(--gold2)}
+.btn-navy{background:var(--navy);color:#f3ecd9}
+.btn-navy:hover{background:var(--navy2)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(0,9,37,.94);backdrop-filter:blur(10px);color:#f3ecd9;border-bottom:1px solid #1c2650}
+.nav{display:flex;align-items:center;gap:22px;min-height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:42px;width:auto}
+.brand .usa{font-size:.62rem;font-weight:800;letter-spacing:.4em;color:var(--gold2);border-left:1px solid #3d4670;padding-left:12px;line-height:1.5}
+.nav nav{display:flex;gap:22px;margin-left:auto}
+.nav nav a{text-decoration:none;font-size:.87rem;font-weight:600;color:#e6dfca;padding:10px 2px}
+.nav nav a:hover{color:var(--gold2)}
+.lang{display:flex;border:1px solid #3d4670;border-radius:999px;overflow:hidden;flex:none}
+.lang button{background:transparent;border:0;color:#c9c2a8;font:inherit;font-weight:800;font-size:.74rem;padding:9px 11px;min-height:38px;cursor:pointer}
+.lang button.on{background:var(--gold);color:#1d1602}
+.nav .btn{min-height:44px;padding:10px 20px;flex:none}
+/* hero */
+.hero{background:radial-gradient(1100px 600px at 85% -10%,#16215c 0%,var(--navy) 55%);color:#f3ecd9;padding:0;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;min-height:680px}
+.hero-copy{padding:88px 22px 76px max(22px,calc((100vw - var(--max))/2 + 22px));display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-size:clamp(2.8rem,5.6vw,4.7rem)}
+.hero .lead{color:#c6cbe4;margin:24px 0 30px;font-size:1.12rem}
+.status{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;border:1px solid #3d4670;border-radius:999px;
+  padding:9px 16px;font-size:.8rem;font-weight:700;letter-spacing:.04em;color:var(--sand);margin-bottom:26px}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--gold2);flex:none;animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero-note{margin-top:22px;font-size:.88rem;color:#9aa3c4}
+.hero-note a{color:var(--gold2);font-weight:700;text-decoration:none}
+.hero-img{position:relative;min-height:460px}
+.hero-img>img,.hero-img>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--navy) 0%,transparent 30%),linear-gradient(0deg,rgba(0,9,37,.55),transparent 42%)}
+.hero-badge{position:absolute;z-index:2;left:30px;bottom:30px;background:rgba(0,9,37,.85);backdrop-filter:blur(8px);
+  border:1px solid #3d4670;border-radius:16px;padding:16px 20px;max-width:340px}
+.hero-badge b{font-family:"Cormorant Garamond",serif;font-size:1.45rem;color:var(--gold2);line-height:1.15;display:block}
+.hero-badge p{margin:5px 0 0;font-size:.85rem;color:#d8d2ba}
+.trust{background:var(--navy);color:#c6cbe4;border-top:1px solid #1c2650;padding:28px 0}
+.trust .wrap{display:flex;flex-wrap:wrap;gap:16px 44px;justify-content:space-between}
+.trust div{font-size:.88rem;max-width:250px}
+.trust b{display:block;color:#fff;font-family:"Cormorant Garamond",serif;font-size:1.42rem;line-height:1.15;margin-bottom:2px}
+/* values */
+.values{background:var(--paper2);padding:0;border-bottom:1px solid var(--line)}
+.values .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.values div{padding:30px 20px;text-align:center;border-left:1px solid var(--line)}
+.values div:first-child{border-left:0}
+.values b{font-family:"Cormorant Garamond",serif;font-size:1.7rem;font-weight:600;display:block}
+.values span{font-size:.82rem;color:var(--muted)}
+/* about */
+.about-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:60px;align-items:center}
+.about-grid .logo-mark{height:74px;width:auto;margin-bottom:26px}
+.photo-frame{position:relative}
+.photo-frame img{border-radius:var(--radius);width:100%;height:100%;object-fit:cover}
+.photo-frame::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);border-radius:var(--radius);z-index:-1}
+.caption{font-size:.84rem;color:var(--muted);margin-top:14px}
+.facts{list-style:none;padding:0;margin:28px 0 0}
+.facts li{padding:14px 0 14px 36px;position:relative;border-top:1px solid var(--line)}
+.facts li::before{content:"◆";position:absolute;left:6px;top:16px;color:var(--gold);font-size:.72rem}
+.facts b{display:block}
+.facts span{color:var(--muted);font-size:.93rem}
+/* method */
+.method{background:var(--navy);color:#f3ecd9}
+.method .lead{color:#c6cbe4}
+.method-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:36px}
+.pillar{border:1px solid #2a3468;border-radius:16px;padding:20px}
+.pillar b{font-family:"Cormorant Garamond",serif;font-size:1.5rem;color:var(--gold2);display:block;line-height:1.15}
+.pillar span{font-size:.87rem;color:#b9c0dc}
+.method-photos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.method-photos img{border-radius:16px;height:100%;width:100%;object-fit:cover}
+.method-photos .tall{grid-row:span 2;min-height:520px}
+.method-photos .half{min-height:252px}
+/* results */
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px;flex-wrap:wrap}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.gallery figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.gallery img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform .6s ease}
+.gallery figure:hover img{transform:scale(1.04)}
+.gallery figcaption{padding:13px 16px;font-size:.82rem;font-weight:700;letter-spacing:.03em}
+.gallery figcaption span{display:block;font-weight:500;color:var(--muted)}
+.disclaimer{font-size:.83rem;color:var(--muted);margin-top:20px;max-width:820px}
+/* testimonials */
+.testimonials{background:var(--navy);color:#f3ecd9}
+.testimonials .lead{color:#c6cbe4}
+.testi-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;max-width:860px;margin:0 auto}
+.testi{background:#0a1233;border:1px solid #2a3468;border-radius:var(--radius);overflow:hidden}
+.testi video{width:100%;aspect-ratio:9/13;object-fit:cover;display:block;background:#000}
+.testi .cap{padding:18px 20px}
+.testi .cap b{font-family:"Cormorant Garamond",serif;font-size:1.4rem;color:var(--gold2);display:block;line-height:1.15}
+.testi .cap span{font-size:.87rem;color:#b9c0dc}
+@media(max-width:640px){.testi-grid{grid-template-columns:1fr}}
+/* founder */
+.founder{background:var(--paper2)}
+.founder-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center}
+.founder .photo-frame img{aspect-ratio:4/5}
+.cred{list-style:none;padding:0;margin:26px 0}
+.cred li{padding:13px 0 13px 36px;position:relative;border-top:1px solid var(--line)}
+.cred li::before{content:"◆";position:absolute;left:6px;top:16px;color:var(--gold);font-size:.72rem}
+.cred b{display:block}
+.cred span{color:var(--muted);font-size:.93rem}
+.cred a{color:var(--gold);font-weight:700}
+.social{display:flex;gap:12px;flex-wrap:wrap}
+/* programs */
+.programs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.program{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.program.flagship{border-color:var(--gold);box-shadow:0 24px 50px -30px rgba(196,160,24,.6)}
+.program .ph{height:200px;overflow:hidden;position:relative}
+.program .ph img{width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;top:14px;left:14px;background:var(--navy);color:var(--gold2);font-size:.66rem;font-weight:800;
+  letter-spacing:.16em;text-transform:uppercase;padding:7px 12px;border-radius:999px}
+.program .body{padding:26px;display:flex;flex-direction:column;flex:1}
+.program h3{font-size:1.8rem;margin-bottom:8px}
+.program p{color:var(--muted);margin:0 0 16px;font-size:.95rem}
+.program ul{margin:0;padding:0;list-style:none}
+.program li{padding:7px 0 7px 26px;position:relative;font-size:.92rem;border-top:1px dashed var(--line)}
+.program li::before{content:"◆";position:absolute;left:3px;top:11px;color:var(--gold);font-size:.62rem}
+.format{margin-top:52px;background:var(--navy);color:#f3ecd9;border-radius:var(--radius);padding:42px}
+.format h3{font-size:2rem;margin-bottom:26px}
+.format-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 36px}
+.format-grid b{display:block;color:var(--gold2);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:5px}
+.format-grid span{color:#d8dcef;font-size:.95rem}
+.format .status-line{margin:32px 0 0;padding-top:24px;border-top:1px solid #2a3468;color:var(--sand);font-size:.95rem}
+/* interest */
+.interest{background:var(--paper2)}
+.interest-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+form{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-size:.82rem;font-weight:700;letter-spacing:.03em;margin:0 0 14px}
+input,select,textarea{width:100%;margin-top:6px;font:inherit;font-weight:500;padding:13px 14px;min-height:50px;
+  border:1px solid #d8cdb8;border-radius:12px;background:#fdfbf6;color:var(--ink)}
+textarea{min-height:92px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold2);border-color:var(--gold)}
+.form-note{font-size:.84rem;color:var(--muted);margin:14px 0 0}
+.success{display:none;background:#f6efdb;border:1px solid var(--gold2);border-radius:16px;padding:22px;margin-top:20px}
+.success.show{display:block}
+.success h3{font-size:1.55rem;margin-bottom:6px}
+.success p{margin:0 0 14px;color:#5c5344;font-size:.94rem}
+.success .row{display:flex;gap:10px;flex-wrap:wrap}
+.success .btn{min-height:46px;padding:10px 18px;font-size:.88rem}
+/* faq */
+.faq{max-width:840px;margin:0 auto}
+details{border-top:1px solid var(--line);padding:6px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;padding:16px 34px 16px 2px;position:relative;list-style:none;min-height:36px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:8px;top:12px;font-size:1.4rem;color:var(--gold)}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 18px;color:var(--muted);max-width:720px}
+/* footer */
+footer{background:var(--navy);color:#b9c0dc;padding:60px 0 calc(44px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+footer .wrap{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:40px}
+footer .logo-mark{height:58px;width:auto;margin-bottom:16px}
+footer b{color:#f3ecd9;font-family:"Cormorant Garamond",serif;font-size:1.35rem;letter-spacing:.04em}
+footer a{color:#e6dfca;text-decoration:none;display:inline-block;padding:6px 0}
+footer a:hover{color:var(--gold2)}
+footer p{font-size:.88rem;margin:10px 0 0;max-width:340px}
+.legal{border-top:1px solid #1c2650;margin-top:44px;padding-top:24px;font-size:.8rem;color:#8b93b8}
+.sticky-cta{display:none}
+@media(max-width:1020px){.nav nav{display:none}}
+@media(max-width:920px){
+  section{padding:64px 0}
+  .hero-grid{grid-template-columns:1fr;min-height:0}
+  .hero-copy{padding:58px 22px 46px}
+  .hero-img{min-height:440px}
+  .hero-img::after{background:linear-gradient(180deg,var(--navy) 0%,transparent 20%),linear-gradient(0deg,rgba(0,9,37,.55),transparent 42%)}
+  .about-grid,.method-grid,.founder-grid,.interest-grid{grid-template-columns:1fr;gap:40px}
+  .programs{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr 1fr}
+  .format-grid{grid-template-columns:1fr 1fr}
+  .format{padding:32px 24px}
+  footer .wrap{grid-template-columns:1fr}
+  .sticky-cta{display:block;position:fixed;left:14px;right:14px;z-index:60;
+    bottom:calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .sticky-cta .btn{width:100%;box-shadow:0 14px 34px -12px rgba(0,9,37,.6)}
+  body{padding-bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+}
+@media(max-width:560px){
+  .frow,.pillars{grid-template-columns:1fr}
+  .values .wrap{grid-template-columns:1fr}
+  .values div{border-left:0;border-top:1px solid var(--line)}
+  .values div:first-child{border-top:0}
+  form{padding:24px 20px}
+  .nav{gap:12px}
+  .brand img{height:34px}
+  .brand .usa{display:none}
+  .nav .btn{display:none}
+  .gallery{grid-template-columns:1fr}
+  .format-grid{grid-template-columns:1fr}
+  .method-photos .tall{min-height:380px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Colli Academy USA">
+      <img src="assets/logo-white.png" alt="Colli Academy">
+      <span class="usa">USA</span>
+    </a>
+    <nav>
+      <a href="#about" data-i18n="nav_about">The Academy</a>
+      <a href="#method" data-i18n="nav_method">The Method</a>
+      <a href="#results" data-i18n="nav_results">Results</a>
+      <a href="#founder" data-i18n="nav_founder">Founder</a>
+      <a href="#programs" data-i18n="nav_programs">U.S. Programs</a>
+      <a href="#faq" data-i18n="nav_faq">FAQ</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / Idioma">
+      <button type="button" data-lang="en" class="on">EN</button>
+      <button type="button" data-lang="pt">PT</button>
+      <button type="button" data-lang="es">ES</button>
+    </div>
+    <a class="btn btn-gold" href="#interest" data-i18n="nav_cta">Join the interest list</a>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="status"><i></i><span data-i18n="hero_status">U.S. program in development — enrollment not yet open</span></p>
+      <p class="eyebrow" data-i18n="hero_eyebrow">Colli Academy · United States</p>
+      <h1 data-i18n-html="hero_h1">Brazilian excellence in aesthetic dentistry, <em>coming to the United States.</em></h1>
+      <p class="lead" data-i18n="hero_lead">Colli Academy is the training institute founded by Dr. Aline Colli, creator of the Resy Evolution® composite veneer technique. Its U.S. presence is now being structured to offer in-person training for dentists of all nationalities — beginning in Orlando and Miami, Florida, and welcoming professionals from across the country.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-gold" href="#interest" data-i18n="hero_cta1">Join the interest list</a>
+        <a class="btn btn-ghost" href="#method" data-i18n="hero_cta2">Discover the method</a>
+      </div>
+      <p class="hero-note"><span data-i18n="hero_phone_label">U.S. phone</span>: <a href="tel:+13213570048">+1 (321) 357-0048</a> · <span data-i18n="hero_langs">Training planned in English, Portuguese and Spanish</span></p>
+    </div>
+    <div class="hero-img">
+      <video id="hero-film" src="assets/institutional-film.mp4" poster="assets/aline-hero.jpg" autoplay muted loop playsinline preload="auto" aria-label="Colli Academy institutional film: Dr. Aline Colli, her students and smile results"></video>
+      <div class="hero-badge">
+        <b>Dr. Aline Colli</b>
+        <p data-i18n="hero_badge">Founder of Colli Academy and creator of Resy Evolution® — a signature technique built on naturalness, facial biotype, minimal invasiveness and durability.</p>
+      </div>
+    </div>
+  </div>
+  <div class="trust">
+    <div class="wrap">
+      <div><b data-i18n="trust1_b">Registered trademark</b><span data-i18n="trust1">Colli Academy® registered in Brazil (INPI) for education</span></div>
+      <div><b data-i18n="trust2_b">Florida corporation</b><span data-i18n="trust2">Colli Academy Business Training Corp, active in Florida</span></div>
+      <div><b>190k+</b><span data-i18n="trust3">community following Dr. Aline Colli's work</span></div>
+      <div><b>EN · PT · ES</b><span data-i18n="trust4">programs planned in three languages</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="values">
+  <div class="wrap">
+    <div><b data-i18n="v1_b">Light</b><span data-i18n="v1">the natural play of light in every smile</span></div>
+    <div><b data-i18n="v2_b">Technology</b><span data-i18n="v2">digital planning and modern materials</span></div>
+    <div><b data-i18n="v3_b">Science</b><span data-i18n="v3">evidence-based, minimally invasive dentistry</span></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <img class="logo-mark" src="assets/logo-navy.png" alt="Colli Academy logo">
+      <p class="eyebrow" data-i18n="about_eyebrow">The Academy</p>
+      <h2 data-i18n-html="about_h2">A Brazilian institute, <em>an international vocation.</em></h2>
+      <p class="lead" style="margin-top:18px" data-i18n="about_lead">Born in Curitiba, Brazil, Colli Academy trains dentists in aesthetic dentistry through in-person courses, lectures and hands-on practice led by Dr. Aline Colli. The institute now extends its mission to the United States through Colli Academy Business Training Corp, registered in Florida.</p>
+      <ul class="facts">
+        <li><b data-i18n="af1_b">Proven in Brazil</b><span data-i18n="af1">Classroom cohorts of dentists trained and certified in the Resy Evolution® technique.</span></li>
+        <li><b data-i18n="af2_b">Structured for the U.S.</b><span data-i18n="af2">A Florida corporation created to bring the Academy's training programs to American soil.</span></li>
+        <li><b data-i18n="af3_b">Open to the world</b><span data-i18n="af3">Designed for dentists of all nationalities practicing — or preparing to practice — in the United States.</span></li>
+      </ul>
+    </div>
+    <figure class="photo-frame reveal" style="margin:0">
+      <img src="assets/class-graduation.jpg" alt="Dr. Aline Colli with a graduating Colli Academy class holding their certificates in Brazil" style="aspect-ratio:3/2">
+      <figcaption class="caption" data-i18n="about_caption">A graduating Colli Academy class in Brazil, with Dr. Aline Colli at the center.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section class="method" id="method">
+  <div class="wrap method-grid">
+    <div class="reveal">
+      <p class="eyebrow" data-i18n="method_eyebrow">The Resy Evolution® method</p>
+      <h2 data-i18n-html="method_h2">Not a template. <em>A signature.</em></h2>
+      <p class="lead" style="margin-top:18px" data-i18n="method_lead">Created by Dr. Aline Colli and named in honor of Hesy-Ra, the first dentist in recorded history, Resy Evolution® treats each smile as identity — planned digitally, sculpted by hand in composite resin, and finished to look as if it had always been there.</p>
+      <div class="pillars">
+        <div class="pillar"><b data-i18n="p1_b">Naturalness</b><span data-i18n="p1">Results that read as the patient's own smile, never as a procedure.</span></div>
+        <div class="pillar"><b data-i18n="p2_b">Facial biotype</b><span data-i18n="p2">Every design begins with the face — proportions, personality, identity.</span></div>
+        <div class="pillar"><b data-i18n="p3_b">Minimally invasive</b><span data-i18n="p3">Preserving healthy tooth structure wherever possible.</span></div>
+        <div class="pillar"><b data-i18n="p4_b">Durability</b><span data-i18n="p4">Finishing and maintenance protocols that protect the result for years.</span></div>
+      </div>
+    </div>
+    <div class="method-photos reveal">
+      <img class="tall" src="assets/hands-on-training.jpg" alt="Dr. Aline Colli guiding a student during hands-on practice on a dental model">
+      <img class="half" src="assets/smile-result.jpg" alt="Close-up of a natural smile created with the Resy Evolution technique">
+      <img class="half" src="assets/lecture.jpg" alt="Dr. Aline Colli lecturing to a Colli Academy class">
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section id="results">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="eyebrow" data-i18n="results_eyebrow">Smiles created with the technique</p>
+        <h2 data-i18n-html="results_h2">Results that <em>speak</em> for themselves.</h2>
+      </div>
+      <p class="lead" data-i18n="results_lead">Clinical cases performed by Dr. Aline Colli in Brazil — the same philosophy and protocols taught in Colli Academy training.</p>
+    </div>
+    <div class="gallery reveal">
+      <figure><img src="assets/before-after-1.jpg" alt="Before and after smile transformation with composite veneers"><figcaption><span data-i18n="case_label">Before / After</span><span data-i18n="case1">Composite veneer rehabilitation</span></figcaption></figure>
+      <figure><img src="assets/before-after-2.jpg" alt="Before and after close-up of veneer smile design"><figcaption><span data-i18n="case_label2">Before / After</span><span data-i18n="case2">Smile design in resin</span></figcaption></figure>
+      <figure><img src="assets/before-after-3.jpg" alt="Before and after natural smile enhancement"><figcaption><span data-i18n="case_label3">Before / After</span><span data-i18n="case3">Natural smile enhancement</span></figcaption></figure>
+      <figure><img src="assets/certificate.jpg" alt="Dr. Aline Colli presenting a Colli Academy certificate to a graduating dentist"><figcaption><span data-i18n="case_label4">Colli Academy</span><span data-i18n="case4">Certifying a new Resy Evolution® dentist</span></figcaption></figure>
+    </div>
+    <p class="disclaimer" data-i18n="results_disclaimer">Cases shown were treated in Brazil. Individual results vary according to each patient's clinical condition; images are educational and do not guarantee identical outcomes.</p>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="eyebrow" data-i18n="testi_eyebrow">Testimonials from Brazil</p>
+        <h2 data-i18n-html="testi_h2">In their <em>own words.</em></h2>
+      </div>
+      <p class="lead" data-i18n="testi_lead">Patients treated by Dr. Aline Colli in Brazil share their experience with the Resy Evolution® technique. Videos in Portuguese.</p>
+    </div>
+    <div class="testi-grid reveal">
+      <figure class="testi" style="margin:0">
+        <video src="assets/testimonial-carol.mp4" poster="assets/testimonial-carol-poster.jpg" controls playsinline preload="metadata"></video>
+        <figcaption class="cap"><b>Carol</b><span data-i18n="testi_carol">Patient testimonial · Curitiba, Brazil</span></figcaption>
+      </figure>
+      <figure class="testi" style="margin:0">
+        <video src="assets/testimonial-sandro.mp4" poster="assets/testimonial-sandro-poster.jpg" controls playsinline preload="metadata"></video>
+        <figcaption class="cap"><b>Sandro</b><span data-i18n="testi_sandro">Patient testimonial · Curitiba, Brazil</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- FOUNDER -->
+<section class="founder" id="founder">
+  <div class="wrap founder-grid">
+    <figure class="photo-frame reveal" style="margin:0">
+      <img src="assets/aline-portrait.jpg" alt="Portrait of Dr. Aline Colli">
+      <figcaption class="caption" data-i18n="founder_caption">Dr. Aline Colli — founder of Colli Academy, creator of Resy Evolution®.</figcaption>
+    </figure>
+    <div class="reveal">
+      <p class="eyebrow" data-i18n="founder_eyebrow">The founder</p>
+      <h2>Dr. Aline Colli</h2>
+      <p class="lead" style="margin-top:16px" data-i18n="founder_lead">Brazilian cosmetic dentist and educator. After building a reference practice and training institute in Curitiba, she now leads Colli Academy's expansion to the United States — bringing a technique, a curriculum and a community of dentists with her.</p>
+      <ul class="cred">
+        <li><b data-i18n="cr1_b">Creator of Resy Evolution®</b><span data-i18n="cr1">Signature composite veneer technique, taught through Colli Academy courses and lectures.</span></li>
+        <li><b data-i18n="cr2_b">Founder, Colli Academy &amp; Clínica Viotto Curitiba</b><span data-i18n="cr2">Leading a high-end aesthetic dentistry practice and the institute that trains dentists in her method.</span></li>
+        <li><b data-i18n="cr3_b">Registered trademark holder</b><span data-i18n="cr3">Colli Academy® registered with Brazil's INPI for education services.</span></li>
+        <li><b data-i18n="cr4_b">Licensed dentist in Brazil</b><span data-i18n="cr4">CRO-PR 31599 · aesthetic dentistry and facial harmonization.</span></li>
+        <li><b data-i18n="cr5_b">Published and recognized</b><span><span data-i18n="cr5">Her technique was featured in the Brazilian press</span> — <a href="https://gazetadanoticia.com.br/2025/04/16/dra-aline-colli-e-a-tecnica-resy-evolution-a-tecnica-que-esta-transformando-a-odontologia-estetica/" target="_blank" rel="noopener" data-i18n="cr5_link">read the article</a>.</span></li>
+        <li><b data-i18n="cr6_b">190k+ community</b><span data-i18n="cr6">An audience of patients and dentists following her cases, technique and teaching.</span></li>
+      </ul>
+      <div class="social">
+        <a class="btn btn-navy" href="https://www.instagram.com/dra.alinecolli/" target="_blank" rel="noopener">@dra.alinecolli</a>
+        <a class="btn btn-gold" href="https://www.instagram.com/colliacademy/" target="_blank" rel="noopener">@colliacademy</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section id="programs">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="eyebrow" data-i18n="programs_eyebrow">Planned U.S. programs</p>
+        <h2 data-i18n-html="programs_h2">Training designed for <em>American practice.</em></h2>
+      </div>
+      <p class="lead" data-i18n="programs_lead">The Academy's curriculum is being adapted for the United States. Programs below are planned — final content, dates and venues will be announced at launch.</p>
+    </div>
+    <div class="programs reveal">
+      <article class="program flagship">
+        <div class="ph"><img src="assets/hands-on-training.jpg" alt="Hands-on composite veneer training on a model"><span class="tag" data-i18n="tag_flag">Flagship · Planned</span></div>
+        <div class="body">
+          <h3>Resy Evolution®</h3>
+          <p data-i18n="pr1_p">The signature immersion: premium stratified composite veneers, from case selection and smile planning to stratification, finishing and longevity.</p>
+          <ul>
+            <li data-i18n="pr1_1">Smile planning around facial biotype</li>
+            <li data-i18n="pr1_2">Stratification, color and translucency</li>
+            <li data-i18n="pr1_3">Anatomy, texture and natural light</li>
+            <li data-i18n="pr1_4">Finishing, polishing and maintenance</li>
+          </ul>
+        </div>
+      </article>
+      <article class="program">
+        <div class="ph"><img src="assets/smile-result.jpg" alt="Natural smile design result"><span class="tag" data-i18n="tag_planned">Planned</span></div>
+        <div class="body">
+          <h3 data-i18n="pr2_h">Smile Design &amp; Porcelain</h3>
+          <p data-i18n="pr2_p">When resin ends and porcelain begins: digital planning, case selection and the workflow for predictable, high-end smile makeovers.</p>
+          <ul>
+            <li data-i18n="pr2_1">Resin vs. porcelain: choosing with confidence</li>
+            <li data-i18n="pr2_2">Digital smile planning and mock-ups</li>
+            <li data-i18n="pr2_3">Preparation, temporaries and cementation</li>
+            <li data-i18n="pr2_4">Clinical photography and case documentation</li>
+          </ul>
+        </div>
+      </article>
+      <article class="program">
+        <div class="ph"><img src="assets/lecture.jpg" alt="Dr. Aline Colli teaching a classroom of dentists"><span class="tag" data-i18n="tag_planned2">Planned</span></div>
+        <div class="body">
+          <h3 data-i18n="pr3_h">Aesthetic Practice &amp; Patient Experience</h3>
+          <p data-i18n="pr3_p">The full-face view behind the smile — and the consultation, positioning and patient-experience standards of a premium aesthetic practice.</p>
+          <ul>
+            <li data-i18n="pr3_1">Full-face assessment and treatment planning</li>
+            <li data-i18n="pr3_2">Consultations that build trust</li>
+            <li data-i18n="pr3_3">Premium positioning and case presentation</li>
+            <li data-i18n="pr3_4">Brand, content and patient journey</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+
+    <div class="format reveal">
+      <h3 data-i18n="format_h">How U.S. training will work</h3>
+      <div class="format-grid">
+        <div><b data-i18n="fm1_b">Format</b><span data-i18n="fm1">In-person, combining theory and supervised practice.</span></div>
+        <div><b data-i18n="fm2_b">Hands-on</b><span data-i18n="fm2">Practice on dental models and mannequins, with direct correction.</span></div>
+        <div><b data-i18n="fm3_b">Classroom cohorts</b><span data-i18n="fm3">Group classes for professionals — no individual VIP mentoring at this stage.</span></div>
+        <div><b data-i18n="fm4_b">Where</b><span data-i18n="fm4">Beginning in Orlando and Miami, Florida — welcoming dentists from across the United States.</span></div>
+        <div><b data-i18n="fm5_b">Who</b><span data-i18n="fm5">Dentists of all nationalities. Eligibility and scope of practice are confirmed before enrollment.</span></div>
+        <div><b data-i18n="fm6_b">Languages</b><span data-i18n="fm6">Programs planned in American English, Portuguese and Spanish.</span></div>
+      </div>
+      <p class="status-line" data-i18n="format_status">Status: the U.S. program is in development. Dates, venue and tuition will be announced at launch — no enrollment or payment is being accepted at this time. Join the interest list to be notified first.</p>
+    </div>
+  </div>
+</section>
+
+<!-- INTEREST LIST -->
+<section class="interest" id="interest">
+  <div class="wrap interest-grid">
+    <div class="reveal">
+      <p class="eyebrow" data-i18n="interest_eyebrow">Interest list</p>
+      <h2 data-i18n-html="interest_h2">Be notified when <em>U.S. training</em> launches.</h2>
+      <p class="lead" style="margin-top:18px" data-i18n="interest_lead">Tell us who you are and where you are. When the first U.S. cohorts are announced, the interest list hears first — before any public release.</p>
+      <ul class="facts">
+        <li><b data-i18n="il1_b">First to know</b><span data-i18n="il1">Dates, city and program details sent to the list before public announcement.</span></li>
+        <li><b data-i18n="il2_b">Simple and basic</b><span data-i18n="il2">Name, email, phone and location — no full professional registration needed now.</span></li>
+        <li><b data-i18n="il3_b">No payment, no obligation</b><span data-i18n="il3">Joining the list is free and reserves nothing but your place in line for information.</span></li>
+      </ul>
+      <p class="lead" style="margin-top:24px;font-size:.95rem"><span data-i18n="interest_phone">Prefer to talk?</span> <a href="tel:+13213570048" style="font-weight:800;color:var(--gold)">+1 (321) 357-0048</a></p>
+    </div>
+    <form id="interest-form" class="reveal" novalidate>
+      <div class="frow">
+        <label><span data-i18n="f_name">Full name *</span><input name="name" required autocomplete="name" placeholder="Dr. Jane Smith"></label>
+        <label><span data-i18n="f_email">Email *</span><input name="email" type="email" required autocomplete="email" placeholder="jane@practice.com"></label>
+      </div>
+      <div class="frow">
+        <label><span data-i18n="f_phone">Phone *</span><input name="phone" type="tel" required autocomplete="tel" placeholder="+1 (555) 000-0000"></label>
+        <label><span data-i18n="f_lang">Preferred language</span>
+          <select name="language">
+            <option>English</option>
+            <option>Português</option>
+            <option>Español</option>
+          </select></label>
+      </div>
+      <div class="frow">
+        <label><span data-i18n="f_city">City *</span><input name="city" required autocomplete="address-level2" placeholder="Orlando"></label>
+        <label><span data-i18n="f_state">State *</span><input name="state" required autocomplete="address-level1" placeholder="FL"></label>
+      </div>
+      <div class="frow">
+        <label><span data-i18n="f_status">Professional status *</span>
+          <select name="status" required>
+            <option value="" data-i18n="f_select">Select…</option>
+            <option data-i18n="f_st1">Licensed dentist</option>
+            <option data-i18n="f_st2">Dentist trained outside the U.S.</option>
+            <option data-i18n="f_st3">Dental student / resident</option>
+            <option data-i18n="f_st4">Not yet licensed / other</option>
+          </select></label>
+        <label><span data-i18n="f_exp">Experience level</span>
+          <select name="experience">
+            <option value="" data-i18n="f_select2">Select…</option>
+            <option data-i18n="f_exp1">Just starting in aesthetics</option>
+            <option data-i18n="f_exp2">Some veneer cases per month</option>
+            <option data-i18n="f_exp3">Veneers are a core service</option>
+          </select></label>
+      </div>
+      <label><span data-i18n="f_msg">Message (optional)</span>
+        <textarea name="message" data-i18n-ph="f_msg_ph" placeholder="Your goals or questions…"></textarea></label>
+      <button class="btn btn-gold" type="submit" style="width:100%" data-i18n="f_submit">Prepare my interest registration</button>
+      <p class="form-note" data-i18n="f_note">This page prepares your registration message so you can send it to the Academy. No payment is taken and no enrollment is made here.</p>
+      <div class="success" id="success" role="status">
+        <h3 data-i18n="ok_h">Your registration is ready ◆</h3>
+        <p data-i18n="ok_p">Send it to Colli Academy to join the interest list — the team will notify you when U.S. training is announced.</p>
+        <div class="row">
+          <a class="btn btn-gold" id="wa-btn" href="#" target="_blank" rel="noopener" data-i18n="ok_wa">Send via WhatsApp</a>
+          <button class="btn btn-navy" type="button" id="copy-btn" data-i18n="ok_copy">Copy message</button>
+          <button class="btn btn-navy" type="button" id="dl-btn" style="background:transparent;border:1px solid var(--gold);color:var(--ink)" data-i18n="ok_dl">Download .txt</button>
+        </div>
+        <p id="copy-feedback" style="margin:12px 0 0;font-weight:700"></p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <p class="eyebrow" style="text-align:center" data-i18n="faq_eyebrow">Questions</p>
+    <h2 style="text-align:center;margin-bottom:44px" data-i18n-html="faq_h2">About the <em>U.S. program</em></h2>
+    <div class="faq reveal">
+      <details><summary data-i18n="q1">When do U.S. classes begin?</summary><p data-i18n="a1">The U.S. program is currently in development. Dates will be announced at launch, and the interest list will be notified first. No enrollment is open yet.</p></details>
+      <details><summary data-i18n="q2">Where will training take place?</summary><p data-i18n="a2">The first cohorts are planned for Florida — Orlando and Miami — and dentists from across the United States are welcome. Exact venues are confirmed at announcement.</p></details>
+      <details><summary data-i18n="q3">Who can join?</summary><p data-i18n="a3">Programs are designed for dentists of all nationalities. Because licensing and scope of practice vary by state, eligibility is confirmed individually before any enrollment.</p></details>
+      <details><summary data-i18n="q4">In which languages will classes be taught?</summary><p data-i18n="a4">Programs are planned in American English, Portuguese and Spanish — the languages Dr. Aline Colli works in.</p></details>
+      <details><summary data-i18n="q5">What is the training format?</summary><p data-i18n="a5">In-person classroom cohorts combining theory and supervised hands-on practice on dental models and mannequins. Individual VIP mentoring is not part of this stage.</p></details>
+      <details><summary data-i18n="q6">How much will it cost? Can I pay now?</summary><p data-i18n="a6">Tuition will be announced together with dates and venue at launch. Nothing is being sold and no payment is accepted at this time — joining the interest list is free.</p></details>
+      <details><summary data-i18n="q7">Will continuing-education (CE) credits be offered?</summary><p data-i18n="a7">CE status will be confirmed in writing before enrollment opens for each program. Please do not assume credits until that confirmation is published.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <img class="logo-mark" src="assets/logo-white.png" alt="Colli Academy">
+      <p data-i18n="foot_p">Colli Academy Business Training Corp — Florida, United States. The U.S. presence of Colli Academy, the Brazilian aesthetic dentistry training institute founded by Dr. Aline Colli.</p>
+    </div>
+    <div>
+      <b data-i18n="foot_explore">Explore</b><br>
+      <a href="#about" data-i18n="foot_about">The Academy</a><br>
+      <a href="#method" data-i18n="foot_method">Resy Evolution® method</a><br>
+      <a href="#programs" data-i18n="foot_programs">Planned U.S. programs</a><br>
+      <a href="#interest" data-i18n="foot_interest">Interest list</a>
+    </div>
+    <div>
+      <b data-i18n="foot_contact">Contact</b><br>
+      <a href="tel:+13213570048">+1 (321) 357-0048</a><br>
+      <a href="https://www.instagram.com/colliacademy/" target="_blank" rel="noopener">Instagram · @colliacademy</a><br>
+      <a href="https://www.instagram.com/dra.alinecolli/" target="_blank" rel="noopener">Instagram · @dra.alinecolli</a>
+    </div>
+  </div>
+  <div class="wrap legal" data-i18n="legal">© 2026 Colli Academy Business Training Corp (Florida). Colli Academy® is a trademark registered in Brazil. U.S. training programs are in development; this site is informational, does not offer dental treatment to patients in the United States, and does not accept enrollment or payment. Eligibility and scope of practice vary by state and will be confirmed before enrollment. Clinical images show cases treated in Brazil; individual results vary.</div>
+</footer>
+
+<div class="sticky-cta"><a class="btn btn-gold" href="#interest" data-i18n="sticky">Join the interest list</a></div>
+
+<script>
+var PT = {
+  nav_about:"A Academy", nav_method:"O Método", nav_results:"Resultados", nav_founder:"Fundadora", nav_programs:"Programas nos EUA", nav_faq:"Dúvidas", nav_cta:"Entrar na lista de interesse",
+  hero_status:"Programa nos EUA em desenvolvimento — matrículas ainda não abertas",
+  hero_eyebrow:"Colli Academy · Estados Unidos",
+  hero_h1:"Excelência brasileira em odontologia estética, <em>chegando aos Estados Unidos.</em>",
+  hero_lead:"A Colli Academy é o instituto de formação fundado pela Dra. Aline Colli, criadora da técnica de lentes em resina Resy Evolution®. Sua presença nos EUA está sendo estruturada para oferecer treinamento presencial a dentistas de todas as nacionalidades — começando por Orlando e Miami, na Flórida, e recebendo profissionais de todo o país.",
+  hero_cta1:"Entrar na lista de interesse", hero_cta2:"Conhecer o método",
+  hero_phone_label:"Telefone nos EUA", hero_langs:"Treinamento planejado em inglês, português e espanhol",
+  hero_badge:"Fundadora da Colli Academy e criadora da Resy Evolution® — técnica autoral baseada em naturalidade, biotipo facial, mínima invasividade e durabilidade.",
+  trust1_b:"Marca registrada", trust1:"Colli Academy® registrada no Brasil (INPI) para educação",
+  trust2_b:"Empresa na Flórida", trust2:"Colli Academy Business Training Corp, ativa na Flórida",
+  trust3:"seguidores acompanhando o trabalho da Dra. Aline Colli",
+  trust4:"programas planejados em três idiomas",
+  v1_b:"Luz", v1:"o jogo natural da luz em cada sorriso",
+  v2_b:"Tecnologia", v2:"planejamento digital e materiais modernos",
+  v3_b:"Ciência", v3:"odontologia baseada em evidências e mínima invasividade",
+  about_eyebrow:"A Academy", about_h2:"Um instituto brasileiro, <em>vocação internacional.</em>",
+  about_lead:"Nascida em Curitiba, a Colli Academy forma dentistas em odontologia estética por meio de cursos presenciais, palestras e prática supervisionada conduzidos pela Dra. Aline Colli. Agora o instituto estende sua missão aos Estados Unidos por meio da Colli Academy Business Training Corp, registrada na Flórida.",
+  af1_b:"Comprovada no Brasil", af1:"Turmas presenciais de dentistas formados e certificados na técnica Resy Evolution®.",
+  af2_b:"Estruturada para os EUA", af2:"Empresa na Flórida criada para levar os programas de treinamento da Academy ao território americano.",
+  af3_b:"Aberta ao mundo", af3:"Pensada para dentistas de todas as nacionalidades que atuam — ou se preparam para atuar — nos Estados Unidos.",
+  about_caption:"Turma formada da Colli Academy no Brasil, com a Dra. Aline Colli ao centro.",
+  method_eyebrow:"O método Resy Evolution®", method_h2:"Não é molde. <em>É assinatura.</em>",
+  method_lead:"Criada pela Dra. Aline Colli e nomeada em homenagem a Hesy-Ra, o primeiro dentista de que se tem registro, a Resy Evolution® trata cada sorriso como identidade — planejado digitalmente, esculpido à mão em resina composta e finalizado para parecer que sempre esteve ali.",
+  p1_b:"Naturalidade", p1:"Resultados que parecem o sorriso do próprio paciente, nunca um procedimento.",
+  p2_b:"Biotipo facial", p2:"Todo desenho começa pelo rosto — proporções, personalidade, identidade.",
+  p3_b:"Mínima invasividade", p3:"Preservação da estrutura dental saudável sempre que possível.",
+  p4_b:"Durabilidade", p4:"Protocolos de acabamento e manutenção que protegem o resultado por anos.",
+  results_eyebrow:"Sorrisos criados com a técnica", results_h2:"Resultados que <em>falam</em> por si.",
+  results_lead:"Casos clínicos realizados pela Dra. Aline Colli no Brasil — a mesma filosofia e os mesmos protocolos ensinados na Colli Academy.",
+  case_label:"Antes / Depois", case1:"Reabilitação com lentes em resina",
+  case_label2:"Antes / Depois", case2:"Design do sorriso em resina",
+  case_label3:"Antes / Depois", case3:"Valorização natural do sorriso",
+  case_label4:"Colli Academy", case4:"Certificação de um novo dentista Resy Evolution®",
+  results_disclaimer:"Os casos exibidos foram tratados no Brasil. Os resultados variam conforme a condição clínica de cada paciente; as imagens são educativas e não garantem resultados idênticos.",
+  testi_eyebrow:"Depoimentos do Brasil", testi_h2:"Nas <em>próprias palavras</em> deles.",
+  testi_lead:"Pacientes tratados pela Dra. Aline Colli no Brasil compartilham sua experiência com a técnica Resy Evolution®. Vídeos em português.",
+  testi_carol:"Depoimento de paciente · Curitiba, Brasil", testi_sandro:"Depoimento de paciente · Curitiba, Brasil",
+  founder_eyebrow:"A fundadora",
+  founder_caption:"Dra. Aline Colli — fundadora da Colli Academy, criadora da Resy Evolution®.",
+  founder_lead:"Cirurgiã-dentista e educadora brasileira. Depois de construir uma clínica e um instituto de formação de referência em Curitiba, hoje lidera a expansão da Colli Academy para os Estados Unidos — levando consigo uma técnica, um currículo e uma comunidade de dentistas.",
+  cr1_b:"Criadora da Resy Evolution®", cr1:"Técnica autoral de lentes em resina, ensinada nos cursos e palestras da Colli Academy.",
+  cr2_b:"Fundadora da Colli Academy e da Clínica Viotto Curitiba", cr2:"À frente de uma clínica de odontologia estética de alto padrão e do instituto que forma dentistas no seu método.",
+  cr3_b:"Titular de marca registrada", cr3:"Colli Academy® registrada no INPI para serviços de educação.",
+  cr4_b:"Dentista licenciada no Brasil", cr4:"CRO-PR 31599 · odontologia estética e harmonização facial.",
+  cr5_b:"Publicada e reconhecida", cr5:"Sua técnica foi destaque na imprensa brasileira", cr5_link:"leia a matéria",
+  cr6_b:"Comunidade de 190 mil+", cr6:"Um público de pacientes e dentistas que acompanha seus casos, sua técnica e seu ensino.",
+  programs_eyebrow:"Programas planejados nos EUA", programs_h2:"Formação desenhada para a <em>prática americana.</em>",
+  programs_lead:"O currículo da Academy está sendo adaptado para os Estados Unidos. Os programas abaixo são planejados — conteúdo final, datas e locais serão anunciados no lançamento.",
+  tag_flag:"Carro-chefe · Planejado", tag_planned:"Planejado", tag_planned2:"Planejado",
+  pr1_p:"A imersão autoral: lentes estratificadas premium em resina composta, da seleção do caso e planejamento do sorriso à estratificação, acabamento e longevidade.",
+  pr1_1:"Planejamento do sorriso pelo biotipo facial", pr1_2:"Estratificação, cor e translucidez",
+  pr1_3:"Anatomia, textura e luz natural", pr1_4:"Acabamento, polimento e manutenção",
+  pr2_h:"Design do Sorriso & Porcelana",
+  pr2_p:"Onde a resina termina e a porcelana começa: planejamento digital, seleção de casos e o fluxo para reabilitações previsíveis de alto padrão.",
+  pr2_1:"Resina vs. porcelana: escolher com confiança", pr2_2:"Planejamento digital e mock-ups",
+  pr2_3:"Preparo, provisórios e cimentação", pr2_4:"Fotografia clínica e documentação de casos",
+  pr3_h:"Prática Estética & Experiência do Paciente",
+  pr3_p:"A visão full-face por trás do sorriso — e os padrões de consulta, posicionamento e experiência do paciente de uma clínica estética premium.",
+  pr3_1:"Avaliação full-face e planejamento", pr3_2:"Consultas que constroem confiança",
+  pr3_3:"Posicionamento premium e apresentação de casos", pr3_4:"Marca, conteúdo e jornada do paciente",
+  format_h:"Como será o treinamento nos EUA",
+  fm1_b:"Formato", fm1:"Presencial, combinando teoria e prática supervisionada.",
+  fm2_b:"Prática", fm2:"Treinamento em modelos dentais e manequins, com correção direta.",
+  fm3_b:"Turmas em sala de aula", fm3:"Aulas em grupo para profissionais — sem mentoria individual VIP nesta fase.",
+  fm4_b:"Onde", fm4:"Começando por Orlando e Miami, na Flórida — recebendo dentistas de todos os Estados Unidos.",
+  fm5_b:"Para quem", fm5:"Dentistas de todas as nacionalidades. Elegibilidade e escopo de atuação são confirmados antes da matrícula.",
+  fm6_b:"Idiomas", fm6:"Programas planejados em inglês americano, português e espanhol.",
+  format_status:"Status: o programa nos EUA está em desenvolvimento. Datas, local e investimento serão anunciados no lançamento — nenhuma matrícula ou pagamento está sendo aceito neste momento. Entre na lista de interesse para ser avisado primeiro.",
+  interest_eyebrow:"Lista de interesse", interest_h2:"Seja avisado quando o <em>treinamento nos EUA</em> for lançado.",
+  interest_lead:"Conte quem você é e onde está. Quando as primeiras turmas nos EUA forem anunciadas, a lista de interesse saberá primeiro — antes de qualquer divulgação pública.",
+  il1_b:"Primeiro a saber", il1:"Datas, cidade e detalhes dos programas enviados à lista antes do anúncio público.",
+  il2_b:"Simples e básico", il2:"Nome, e-mail, telefone e localidade — sem cadastro profissional completo agora.",
+  il3_b:"Sem pagamento, sem compromisso", il3:"Entrar na lista é gratuito e guarda apenas o seu lugar na fila de informações.",
+  interest_phone:"Prefere conversar?",
+  f_name:"Nome completo *", f_email:"E-mail *", f_phone:"Telefone *", f_lang:"Idioma preferido",
+  f_city:"Cidade *", f_state:"Estado *", f_status:"Situação profissional *",
+  f_select:"Selecione…", f_select2:"Selecione…",
+  f_st1:"Dentista licenciado", f_st2:"Dentista formado fora dos EUA", f_st3:"Estudante / residente de odontologia", f_st4:"Ainda não licenciado / outro",
+  f_exp:"Nível de experiência", f_exp1:"Começando na estética", f_exp2:"Alguns casos de lentes por mês", f_exp3:"Lentes são serviço central",
+  f_msg:"Mensagem (opcional)", f_msg_ph:"Seus objetivos ou dúvidas…",
+  f_submit:"Preparar meu cadastro de interesse",
+  f_note:"Esta página prepara a mensagem do seu cadastro para você enviar à Academy. Nenhum pagamento é feito e nenhuma matrícula é realizada aqui.",
+  ok_h:"Seu cadastro está pronto ◆",
+  ok_p:"Envie para a Colli Academy para entrar na lista de interesse — a equipe avisará quando o treinamento nos EUA for anunciado.",
+  ok_wa:"Enviar pelo WhatsApp", ok_copy:"Copiar mensagem", ok_dl:"Baixar .txt",
+  faq_eyebrow:"Dúvidas", faq_h2:"Sobre o <em>programa nos EUA</em>",
+  q1:"Quando começam as aulas nos EUA?", a1:"O programa nos EUA está em desenvolvimento. As datas serão anunciadas no lançamento, e a lista de interesse será avisada primeiro. Nenhuma matrícula está aberta ainda.",
+  q2:"Onde será o treinamento?", a2:"As primeiras turmas são planejadas para a Flórida — Orlando e Miami — e dentistas de todos os Estados Unidos são bem-vindos. Os locais exatos serão confirmados no anúncio.",
+  q3:"Quem pode participar?", a3:"Os programas são desenhados para dentistas de todas as nacionalidades. Como licenciamento e escopo de atuação variam por estado, a elegibilidade é confirmada individualmente antes de qualquer matrícula.",
+  q4:"Em quais idiomas as aulas serão ministradas?", a4:"Os programas são planejados em inglês americano, português e espanhol — os idiomas em que a Dra. Aline Colli trabalha.",
+  q5:"Qual é o formato do treinamento?", a5:"Turmas presenciais em sala de aula, combinando teoria e prática supervisionada em modelos dentais e manequins. Mentoria individual VIP não faz parte desta fase.",
+  q6:"Quanto vai custar? Posso pagar agora?", a6:"O investimento será anunciado junto com datas e local, no lançamento. Nada está sendo vendido e nenhum pagamento é aceito neste momento — entrar na lista de interesse é gratuito.",
+  q7:"Haverá créditos de educação continuada (CE)?", a7:"O status de CE será confirmado por escrito antes da abertura das matrículas de cada programa. Não presuma créditos até essa confirmação ser publicada.",
+  foot_p:"Colli Academy Business Training Corp — Flórida, Estados Unidos. A presença nos EUA da Colli Academy, instituto brasileiro de formação em odontologia estética fundado pela Dra. Aline Colli.",
+  foot_explore:"Explore", foot_about:"A Academy", foot_method:"Método Resy Evolution®", foot_programs:"Programas planejados nos EUA", foot_interest:"Lista de interesse",
+  foot_contact:"Contato",
+  legal:"© 2026 Colli Academy Business Training Corp (Flórida). Colli Academy® é marca registrada no Brasil. Os programas de treinamento nos EUA estão em desenvolvimento; este site é informativo, não oferece tratamento odontológico a pacientes nos Estados Unidos e não aceita matrículas ou pagamentos. Elegibilidade e escopo de atuação variam por estado e serão confirmados antes da matrícula. As imagens clínicas mostram casos tratados no Brasil; os resultados individuais variam.",
+  sticky:"Entrar na lista de interesse"
+};
+var ES = {
+  nav_about:"La Academy", nav_method:"El Método", nav_results:"Resultados", nav_founder:"Fundadora", nav_programs:"Programas en EE. UU.", nav_faq:"Preguntas", nav_cta:"Unirme a la lista de interés",
+  hero_status:"Programa en EE. UU. en desarrollo — inscripciones aún no abiertas",
+  hero_eyebrow:"Colli Academy · Estados Unidos",
+  hero_h1:"Excelencia brasileña en odontología estética, <em>llegando a los Estados Unidos.</em>",
+  hero_lead:"Colli Academy es el instituto de formación fundado por la Dra. Aline Colli, creadora de la técnica de carillas de resina Resy Evolution®. Su presencia en EE. UU. se está estructurando para ofrecer formación presencial a dentistas de todas las nacionalidades — comenzando en Orlando y Miami, Florida, y recibiendo profesionales de todo el país.",
+  hero_cta1:"Unirme a la lista de interés", hero_cta2:"Descubrir el método",
+  hero_phone_label:"Teléfono en EE. UU.", hero_langs:"Formación planeada en inglés, portugués y español",
+  hero_badge:"Fundadora de Colli Academy y creadora de Resy Evolution® — una técnica de autor basada en naturalidad, biotipo facial, mínima invasividad y durabilidad.",
+  trust1_b:"Marca registrada", trust1:"Colli Academy® registrada en Brasil (INPI) para educación",
+  trust2_b:"Corporación en Florida", trust2:"Colli Academy Business Training Corp, activa en Florida",
+  trust3:"seguidores del trabajo de la Dra. Aline Colli",
+  trust4:"programas planeados en tres idiomas",
+  v1_b:"Luz", v1:"el juego natural de la luz en cada sonrisa",
+  v2_b:"Tecnología", v2:"planificación digital y materiales modernos",
+  v3_b:"Ciencia", v3:"odontología basada en evidencia y mínima invasividad",
+  about_eyebrow:"La Academy", about_h2:"Un instituto brasileño, <em>vocación internacional.</em>",
+  about_lead:"Nacida en Curitiba, Brasil, Colli Academy forma dentistas en odontología estética mediante cursos presenciales, conferencias y práctica supervisada dirigidos por la Dra. Aline Colli. Ahora el instituto extiende su misión a los Estados Unidos a través de Colli Academy Business Training Corp, registrada en Florida.",
+  af1_b:"Probada en Brasil", af1:"Grupos presenciales de dentistas formados y certificados en la técnica Resy Evolution®.",
+  af2_b:"Estructurada para EE. UU.", af2:"Una corporación en Florida creada para llevar los programas de formación de la Academy a suelo estadounidense.",
+  af3_b:"Abierta al mundo", af3:"Diseñada para dentistas de todas las nacionalidades que ejercen — o se preparan para ejercer — en los Estados Unidos.",
+  about_caption:"Un grupo graduado de Colli Academy en Brasil, con la Dra. Aline Colli en el centro.",
+  method_eyebrow:"El método Resy Evolution®", method_h2:"No es una plantilla. <em>Es una firma.</em>",
+  method_lead:"Creada por la Dra. Aline Colli y nombrada en honor a Hesy-Ra, el primer dentista del que se tiene registro, Resy Evolution® trata cada sonrisa como identidad — planificada digitalmente, esculpida a mano en resina compuesta y terminada para parecer que siempre estuvo ahí.",
+  p1_b:"Naturalidad", p1:"Resultados que se ven como la sonrisa propia del paciente, nunca como un procedimiento.",
+  p2_b:"Biotipo facial", p2:"Todo diseño comienza por el rostro — proporciones, personalidad, identidad.",
+  p3_b:"Mínimamente invasiva", p3:"Preservar la estructura dental sana siempre que sea posible.",
+  p4_b:"Durabilidad", p4:"Protocolos de acabado y mantenimiento que protegen el resultado por años.",
+  results_eyebrow:"Sonrisas creadas con la técnica", results_h2:"Resultados que <em>hablan</em> por sí solos.",
+  results_lead:"Casos clínicos realizados por la Dra. Aline Colli en Brasil — la misma filosofía y los mismos protocolos que se enseñan en Colli Academy.",
+  case_label:"Antes / Después", case1:"Rehabilitación con carillas de resina",
+  case_label2:"Antes / Después", case2:"Diseño de sonrisa en resina",
+  case_label3:"Antes / Después", case3:"Realce natural de la sonrisa",
+  case_label4:"Colli Academy", case4:"Certificación de un nuevo dentista Resy Evolution®",
+  results_disclaimer:"Los casos mostrados fueron tratados en Brasil. Los resultados varían según la condición clínica de cada paciente; las imágenes son educativas y no garantizan resultados idénticos.",
+  testi_eyebrow:"Testimonios desde Brasil", testi_h2:"En sus <em>propias palabras.</em>",
+  testi_lead:"Pacientes tratados por la Dra. Aline Colli en Brasil comparten su experiencia con la técnica Resy Evolution®. Videos en portugués.",
+  testi_carol:"Testimonio de paciente · Curitiba, Brasil", testi_sandro:"Testimonio de paciente · Curitiba, Brasil",
+  founder_eyebrow:"La fundadora",
+  founder_caption:"Dra. Aline Colli — fundadora de Colli Academy, creadora de Resy Evolution®.",
+  founder_lead:"Odontóloga estética y educadora brasileña. Tras construir una clínica y un instituto de formación de referencia en Curitiba, hoy lidera la expansión de Colli Academy a los Estados Unidos — llevando consigo una técnica, un currículo y una comunidad de dentistas.",
+  cr1_b:"Creadora de Resy Evolution®", cr1:"Técnica de autor de carillas de resina, enseñada en los cursos y conferencias de Colli Academy.",
+  cr2_b:"Fundadora de Colli Academy y Clínica Viotto Curitiba", cr2:"Al frente de una clínica de odontología estética de alto nivel y del instituto que forma dentistas en su método.",
+  cr3_b:"Titular de marca registrada", cr3:"Colli Academy® registrada ante el INPI de Brasil para servicios de educación.",
+  cr4_b:"Dentista licenciada en Brasil", cr4:"CRO-PR 31599 · odontología estética y armonización facial.",
+  cr5_b:"Publicada y reconocida", cr5:"Su técnica fue destacada en la prensa brasileña", cr5_link:"leer el artículo",
+  cr6_b:"Comunidad de 190 mil+", cr6:"Una audiencia de pacientes y dentistas que sigue sus casos, su técnica y su enseñanza.",
+  programs_eyebrow:"Programas planeados en EE. UU.", programs_h2:"Formación diseñada para la <em>práctica estadounidense.</em>",
+  programs_lead:"El currículo de la Academy se está adaptando para los Estados Unidos. Los programas siguientes están planeados — el contenido final, las fechas y los lugares se anunciarán en el lanzamiento.",
+  tag_flag:"Insignia · Planeado", tag_planned:"Planeado", tag_planned2:"Planeado",
+  pr1_p:"La inmersión de autor: carillas estratificadas premium de resina compuesta, desde la selección del caso y la planificación de la sonrisa hasta la estratificación, el acabado y la longevidad.",
+  pr1_1:"Planificación de la sonrisa según el biotipo facial", pr1_2:"Estratificación, color y translucidez",
+  pr1_3:"Anatomía, textura y luz natural", pr1_4:"Acabado, pulido y mantenimiento",
+  pr2_h:"Diseño de Sonrisa y Porcelana",
+  pr2_p:"Donde termina la resina y comienza la porcelana: planificación digital, selección de casos y el flujo para rehabilitaciones predecibles de alto nivel.",
+  pr2_1:"Resina vs. porcelana: elegir con confianza", pr2_2:"Planificación digital y mock-ups",
+  pr2_3:"Preparación, provisionales y cementación", pr2_4:"Fotografía clínica y documentación de casos",
+  pr3_h:"Práctica Estética y Experiencia del Paciente",
+  pr3_p:"La visión integral del rostro detrás de la sonrisa — y los estándares de consulta, posicionamiento y experiencia del paciente de una práctica estética premium.",
+  pr3_1:"Evaluación integral del rostro y planificación", pr3_2:"Consultas que generan confianza",
+  pr3_3:"Posicionamiento premium y presentación de casos", pr3_4:"Marca, contenido y recorrido del paciente",
+  format_h:"Cómo será la formación en EE. UU.",
+  fm1_b:"Formato", fm1:"Presencial, combinando teoría y práctica supervisada.",
+  fm2_b:"Práctica", fm2:"Práctica en modelos dentales y maniquíes, con corrección directa.",
+  fm3_b:"Grupos en aula", fm3:"Clases en grupo para profesionales — sin mentoría individual VIP en esta etapa.",
+  fm4_b:"Dónde", fm4:"Comenzando en Orlando y Miami, Florida — recibiendo dentistas de todos los Estados Unidos.",
+  fm5_b:"Para quién", fm5:"Dentistas de todas las nacionalidades. La elegibilidad y el alcance de práctica se confirman antes de la inscripción.",
+  fm6_b:"Idiomas", fm6:"Programas planeados en inglés estadounidense, portugués y español.",
+  format_status:"Estado: el programa en EE. UU. está en desarrollo. Las fechas, el lugar y la inversión se anunciarán en el lanzamiento — no se aceptan inscripciones ni pagos en este momento. Únete a la lista de interés para enterarte primero.",
+  interest_eyebrow:"Lista de interés", interest_h2:"Entérate cuando se lance la <em>formación en EE. UU.</em>",
+  interest_lead:"Cuéntanos quién eres y dónde estás. Cuando se anuncien los primeros grupos en EE. UU., la lista de interés lo sabrá primero — antes de cualquier anuncio público.",
+  il1_b:"Primero en saberlo", il1:"Fechas, ciudad y detalles de los programas enviados a la lista antes del anuncio público.",
+  il2_b:"Simple y básico", il2:"Nombre, correo, teléfono y ubicación — sin registro profesional completo por ahora.",
+  il3_b:"Sin pago, sin compromiso", il3:"Unirse a la lista es gratuito y solo guarda tu lugar en la fila de información.",
+  interest_phone:"¿Prefieres hablar?",
+  f_name:"Nombre completo *", f_email:"Correo electrónico *", f_phone:"Teléfono *", f_lang:"Idioma preferido",
+  f_city:"Ciudad *", f_state:"Estado *", f_status:"Situación profesional *",
+  f_select:"Seleccionar…", f_select2:"Seleccionar…",
+  f_st1:"Dentista licenciado", f_st2:"Dentista formado fuera de EE. UU.", f_st3:"Estudiante / residente de odontología", f_st4:"Aún no licenciado / otro",
+  f_exp:"Nivel de experiencia", f_exp1:"Comenzando en estética", f_exp2:"Algunos casos de carillas al mes", f_exp3:"Las carillas son un servicio central",
+  f_msg:"Mensaje (opcional)", f_msg_ph:"Tus objetivos o preguntas…",
+  f_submit:"Preparar mi registro de interés",
+  f_note:"Esta página prepara el mensaje de tu registro para que lo envíes a la Academy. No se realiza ningún pago ni inscripción aquí.",
+  ok_h:"Tu registro está listo ◆",
+  ok_p:"Envíalo a Colli Academy para unirte a la lista de interés — el equipo te avisará cuando se anuncie la formación en EE. UU.",
+  ok_wa:"Enviar por WhatsApp", ok_copy:"Copiar mensaje", ok_dl:"Descargar .txt",
+  faq_eyebrow:"Preguntas", faq_h2:"Sobre el <em>programa en EE. UU.</em>",
+  q1:"¿Cuándo comienzan las clases en EE. UU.?", a1:"El programa en EE. UU. está en desarrollo. Las fechas se anunciarán en el lanzamiento y la lista de interés será avisada primero. Aún no hay inscripciones abiertas.",
+  q2:"¿Dónde será la formación?", a2:"Los primeros grupos están planeados para Florida — Orlando y Miami — y los dentistas de todos los Estados Unidos son bienvenidos. Los lugares exactos se confirmarán en el anuncio.",
+  q3:"¿Quién puede participar?", a3:"Los programas están diseñados para dentistas de todas las nacionalidades. Como la licencia y el alcance de práctica varían por estado, la elegibilidad se confirma individualmente antes de cualquier inscripción.",
+  q4:"¿En qué idiomas se impartirán las clases?", a4:"Los programas están planeados en inglés estadounidense, portugués y español — los idiomas en los que trabaja la Dra. Aline Colli.",
+  q5:"¿Cuál es el formato de la formación?", a5:"Grupos presenciales en aula que combinan teoría y práctica supervisada en modelos dentales y maniquíes. La mentoría individual VIP no forma parte de esta etapa.",
+  q6:"¿Cuánto costará? ¿Puedo pagar ahora?", a6:"La inversión se anunciará junto con las fechas y el lugar en el lanzamiento. No se está vendiendo nada y no se acepta ningún pago en este momento — unirse a la lista de interés es gratuito.",
+  q7:"¿Se ofrecerán créditos de educación continua (CE)?", a7:"El estado de CE se confirmará por escrito antes de que se abran las inscripciones de cada programa. No asumas créditos hasta que esa confirmación se publique.",
+  foot_p:"Colli Academy Business Training Corp — Florida, Estados Unidos. La presencia en EE. UU. de Colli Academy, el instituto brasileño de formación en odontología estética fundado por la Dra. Aline Colli.",
+  foot_explore:"Explorar", foot_about:"La Academy", foot_method:"Método Resy Evolution®", foot_programs:"Programas planeados en EE. UU.", foot_interest:"Lista de interés",
+  foot_contact:"Contacto",
+  legal:"© 2026 Colli Academy Business Training Corp (Florida). Colli Academy® es una marca registrada en Brasil. Los programas de formación en EE. UU. están en desarrollo; este sitio es informativo, no ofrece tratamiento dental a pacientes en los Estados Unidos y no acepta inscripciones ni pagos. La elegibilidad y el alcance de práctica varían por estado y se confirmarán antes de la inscripción. Las imágenes clínicas muestran casos tratados en Brasil; los resultados individuales varían.",
+  sticky:"Unirme a la lista de interés"
+};
+var EN = {};
+document.querySelectorAll("[data-i18n]").forEach(function(el){ EN[el.getAttribute("data-i18n")] = el.textContent; });
+document.querySelectorAll("[data-i18n-html]").forEach(function(el){ EN[el.getAttribute("data-i18n-html")] = el.innerHTML; });
+document.querySelectorAll("[data-i18n-ph]").forEach(function(el){ EN[el.getAttribute("data-i18n-ph")] = el.getAttribute("placeholder"); });
+var lang = "en";
+function setLang(l){
+  lang = l;
+  var dict = l === "pt" ? PT : (l === "es" ? ES : EN);
+  document.querySelectorAll("[data-i18n]").forEach(function(el){ var k=el.getAttribute("data-i18n"); if(dict[k]) el.textContent = dict[k]; });
+  document.querySelectorAll("[data-i18n-html]").forEach(function(el){ var k=el.getAttribute("data-i18n-html"); if(dict[k]) el.innerHTML = dict[k]; });
+  document.querySelectorAll("[data-i18n-ph]").forEach(function(el){ var k=el.getAttribute("data-i18n-ph"); if(dict[k]) el.setAttribute("placeholder", dict[k]); });
+  document.documentElement.lang = l === "pt" ? "pt-BR" : (l === "es" ? "es" : "en");
+  document.querySelectorAll(".lang button").forEach(function(b){ b.classList.toggle("on", b.getAttribute("data-lang") === l); });
+}
+document.querySelectorAll(".lang button").forEach(function(b){
+  b.addEventListener("click", function(){ setLang(b.getAttribute("data-lang")); });
+});
+
+if (window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+  var film = document.getElementById("hero-film");
+  if (film){ film.removeAttribute("autoplay"); film.pause(); film.setAttribute("controls",""); }
+}
+if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, {threshold:.12});
+  document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
+} else {
+  document.querySelectorAll(".reveal").forEach(function(el){ el.classList.add("in"); });
+}
+
+var registrationText = "";
+document.getElementById("interest-form").addEventListener("submit", function(ev){
+  ev.preventDefault();
+  var f = ev.target;
+  if (!f.checkValidity()){ f.reportValidity(); return; }
+  var d = new FormData(f);
+  var loc = d.get("city") + ", " + d.get("state");
+  var lines;
+  if (lang === "pt") lines = [
+    "Olá, Colli Academy! Quero entrar na lista de interesse do treinamento nos EUA. ◆",
+    "Nome: " + d.get("name"), "E-mail: " + d.get("email"), "Telefone: " + d.get("phone"),
+    "Cidade/estado: " + loc, "Situação profissional: " + d.get("status"),
+    "Experiência: " + (d.get("experience") || "—"), "Idioma preferido: " + d.get("language"),
+    "Mensagem: " + (d.get("message") || "—")
+  ];
+  else if (lang === "es") lines = [
+    "¡Hola, Colli Academy! Quiero unirme a la lista de interés de la formación en EE. UU. ◆",
+    "Nombre: " + d.get("name"), "Correo: " + d.get("email"), "Teléfono: " + d.get("phone"),
+    "Ciudad/estado: " + loc, "Situación profesional: " + d.get("status"),
+    "Experiencia: " + (d.get("experience") || "—"), "Idioma preferido: " + d.get("language"),
+    "Mensaje: " + (d.get("message") || "—")
+  ];
+  else lines = [
+    "Hello, Colli Academy! I'd like to join the interest list for U.S. training. ◆",
+    "Name: " + d.get("name"), "Email: " + d.get("email"), "Phone: " + d.get("phone"),
+    "City/state: " + loc, "Professional status: " + d.get("status"),
+    "Experience: " + (d.get("experience") || "—"), "Preferred language: " + d.get("language"),
+    "Message: " + (d.get("message") || "—")
+  ];
+  registrationText = lines.join("\n");
+  document.getElementById("wa-btn").href = "https://wa.me/13213570048?text=" + encodeURIComponent(registrationText);
+  var box = document.getElementById("success");
+  box.classList.add("show");
+  document.getElementById("copy-feedback").textContent = "";
+  box.scrollIntoView({behavior:"smooth", block:"center"});
+});
+document.getElementById("copy-btn").addEventListener("click", function(){
+  var fb = document.getElementById("copy-feedback");
+  function done(){ fb.textContent = lang === "pt" ? "Copiado! Agora envie para a Colli Academy." : (lang === "es" ? "¡Copiado! Ahora envíalo a Colli Academy." : "Copied! Now send it to Colli Academy."); }
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(registrationText).then(done, function(){ fallback(); });
+  } else fallback();
+  function fallback(){
+    var ta = document.createElement("textarea");
+    ta.value = registrationText; document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); done(); } catch(e){ fb.textContent = registrationText; }
+    document.body.removeChild(ta);
+  }
+});
+document.getElementById("dl-btn").addEventListener("click", function(){
+  var blob = new Blob([registrationText], {type:"text/plain;charset=utf-8"});
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "colli-academy-usa-interest.txt";
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  setTimeout(function(){ URL.revokeObjectURL(a.href); }, 2000);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "description": "A website for Colli Academy in the United States to attract students to its courses.",
+  "entry": "index.html",
+  "name": "Colli Academy USA",
+  "platformVersion": 15,
+  "runtime": "static",
+  "slug": "colli-academy-usa"
+}
