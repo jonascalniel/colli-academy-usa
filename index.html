@@ -10,12 +10,12 @@
 <meta property="og:title" content="Colli Academy USA — Resy Evolution® by Dr. Aline Colli">
 <meta property="og:description" content="Brazilian excellence in aesthetic dentistry, coming to the United States. In-person training for dentists of all nationalities, planned for Florida.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://colliacademyusa.com/assets/aline-hero.jpg?v=20261222b">
-<meta property="og:image:width" content="933">
-<meta property="og:image:height" content="1400">
+<meta property="og:image" content="https://colliacademyusa.com/assets/og-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Dr. Aline Colli, founder of Colli Academy">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://colliacademyusa.com/assets/aline-hero.jpg?v=20261222b">
+<meta name="twitter:image" content="https://colliacademyusa.com/assets/og-share.jpg">
 <link rel="icon" href="assets/favicon.png">
 <title>Colli Academy USA — Resy Evolution® by Dr. Aline Colli</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -65,8 +65,8 @@ header{position:sticky;top:0;z-index:50;background:rgba(0,9,37,.94);backdrop-fil
 .nav .btn{min-height:44px;padding:10px 20px;flex:none}
 /* hero */
 .hero{background:radial-gradient(1100px 600px at 85% -10%,#16215c 0%,var(--navy) 55%);color:#f3ecd9;padding:0;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;min-height:680px}
-.hero-copy{padding:88px 22px 76px max(22px,calc((100vw - var(--max))/2 + 22px));display:flex;flex-direction:column;justify-content:center}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;min-height:600px;max-width:var(--max);margin:0 auto;padding:0 22px;gap:44px}
+.hero-copy{padding:72px 0 64px;display:flex;flex-direction:column;justify-content:center}
 .hero h1{font-size:clamp(2.8rem,5.6vw,4.7rem)}
 .hero .lead{color:#c6cbe4;margin:24px 0 30px;font-size:1.12rem}
 .status{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;border:1px solid #3d4670;border-radius:999px;
@@ -76,12 +76,12 @@ header{position:sticky;top:0;z-index:50;background:rgba(0,9,37,.94);backdrop-fil
 .hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
 .hero-note{margin-top:22px;font-size:.88rem;color:#9aa3c4}
 .hero-note a{color:var(--gold2);font-weight:700;text-decoration:none}
-.hero-img{position:relative;min-height:460px}
+.hero-img{position:relative;min-height:460px;margin:36px 0;border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35)}
 .hero-img>img,.hero-img>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
 .hero-slide{opacity:0;transform:scale(1.05);transition:opacity 1.2s ease,transform 6s ease}
 .hero-slide.on{opacity:1;transform:scale(1)}
 .hs1{object-position:center 40%}.hs2{object-position:center 6%}.hs3{object-position:center 28%}.hs4{object-position:62% 30%}
-.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--navy) 0%,transparent 30%),linear-gradient(0deg,rgba(0,9,37,.55),transparent 42%)}
+.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,9,37,.55),transparent 42%)}
 .hero-badge{position:absolute;z-index:2;left:30px;bottom:30px;background:rgba(0,9,37,.85);backdrop-filter:blur(8px);
   border:1px solid #3d4670;border-radius:16px;padding:16px 20px;max-width:340px}
 .hero-badge b{font-family:"Cormorant Garamond",serif;font-size:1.45rem;color:var(--gold2);line-height:1.15;display:block}
@@ -230,9 +230,9 @@ footer p{font-size:.88rem;margin:10px 0 0;max-width:340px}
 @media(max-width:1020px){.nav nav{display:none}}
 @media(max-width:920px){
   section{padding:64px 0}
-  .hero-grid{grid-template-columns:1fr;min-height:0}
+  .hero-grid{grid-template-columns:1fr;min-height:0;max-width:none;padding:0;gap:0}
   .hero-copy{padding:44px 22px 52px;order:2}
-  .hero-img{min-height:560px;order:1}
+  .hero-img{min-height:560px;order:1;margin:0;border-radius:0;box-shadow:none}
   .hero-img::after{background:linear-gradient(180deg,var(--navy) 0%,transparent 14%),linear-gradient(0deg,rgba(0,9,37,.45),transparent 34%)}
   .hs1{object-position:center 44%}.hs2{object-position:center 4%}.hs3{object-position:center 24%}.hs4{object-position:62% 24%}
   .hero-badge{left:14px;right:14px;bottom:14px;max-width:none;padding:12px 16px}
