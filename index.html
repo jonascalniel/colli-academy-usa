@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://colliacademyusa.com/">
 <meta name="description" content="Colli Academy USA — the U.S. presence of Colli Academy, the Brazilian aesthetic dentistry training institute founded by Dr. Aline Colli, creator of the Resy Evolution® technique. In-person training for dentists planned for Orlando and Miami, Florida. Join the interest list.">
 <meta property="og:title" content="Colli Academy USA — Resy Evolution® by Dr. Aline Colli">
 <meta property="og:description" content="Brazilian excellence in aesthetic dentistry, coming to the United States. In-person training for dentists of all nationalities, planned for Florida.">
@@ -141,6 +143,19 @@ header{position:sticky;top:0;z-index:50;background:rgba(0,9,37,.94);backdrop-fil
 .cred span{color:var(--muted);font-size:.93rem}
 .cred a{color:var(--gold);font-weight:700}
 .social{display:flex;gap:12px;flex-wrap:wrap}
+/* evidence */
+.timeline{list-style:none;padding:0;margin:34px 0 0}
+.timeline li{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:16px 0;border-top:1px solid var(--line)}
+.timeline b{font-family:"Cormorant Garamond",serif;font-size:1.5rem;color:var(--gold)}
+.timeline span{color:var(--muted)}
+.timeline span b{font-family:Montserrat,sans-serif;font-size:1rem;color:var(--ink);display:block}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.card h3{font-size:1.6rem;margin-bottom:8px}
+.card p,.card li{color:var(--muted);font-size:.94rem}
+.card ul{margin:0;padding-left:18px}
+.card a{color:var(--gold);font-weight:700;word-break:break-all}
+@media(max-width:920px){.cards{grid-template-columns:1fr}.timeline li{grid-template-columns:84px 1fr}}
 /* programs */
 .programs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .program{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
@@ -249,6 +264,7 @@ footer p{font-size:.88rem;margin:10px 0 0;max-width:340px}
       <a href="#method" data-i18n="nav_method">The Method</a>
       <a href="#results" data-i18n="nav_results">Results</a>
       <a href="#founder" data-i18n="nav_founder">Founder</a>
+      <a href="#evidence" data-i18n="nav_evidence">Evidence</a>
       <a href="#programs" data-i18n="nav_programs">U.S. Programs</a>
       <a href="#faq" data-i18n="nav_faq">FAQ</a>
     </nav>
@@ -287,8 +303,8 @@ footer p{font-size:.88rem;margin:10px 0 0;max-width:340px}
   <div class="trust">
     <div class="wrap">
       <div><b data-i18n="trust1_b">Registered trademark</b><span data-i18n="trust1">Colli Academy® registered in Brazil (INPI) for education</span></div>
-      <div><b data-i18n="trust2_b">Florida corporation</b><span data-i18n="trust2">Colli Academy Business Training Corp, active in Florida</span></div>
-      <div><b>190k+</b><span data-i18n="trust3">community following Dr. Aline Colli's work</span></div>
+      <div><b data-i18n="trust2_b">Florida corporation</b><span data-i18n="trust2">Colli Academy Business Training Corp, Florida</span></div>
+      <div><b>50+</b><span data-i18n="trust3">professionals trained in Brazil in the Resy Evolution® technique</span></div>
       <div><b>EN · PT · ES</b><span data-i18n="trust4">programs planned in three languages</span></div>
     </div>
   </div>
@@ -401,16 +417,79 @@ footer p{font-size:.88rem;margin:10px 0 0;max-width:340px}
       <p class="lead" style="margin-top:16px" data-i18n="founder_lead">Brazilian cosmetic dentist and educator. After building a reference practice and training institute in Curitiba, she now leads Colli Academy's expansion to the United States — bringing a technique, a curriculum and a community of dentists with her.</p>
       <ul class="cred">
         <li><b data-i18n="cr1_b">Creator of Resy Evolution®</b><span data-i18n="cr1">Signature composite veneer technique, taught through Colli Academy courses and lectures.</span></li>
-        <li><b data-i18n="cr2_b">Founder, Colli Academy &amp; Clínica Viotto Curitiba</b><span data-i18n="cr2">Leading a high-end aesthetic dentistry practice and the institute that trains dentists in her method.</span></li>
+        <li><b data-i18n="cr2_b">Founder of Colli Academy (Brazil, 2023)</b><span data-i18n="cr2">Founder and academic director of the institute that trains dentists in her method.</span></li>
         <li><b data-i18n="cr3_b">Registered trademark holder</b><span data-i18n="cr3">Colli Academy® registered with Brazil's INPI for education services.</span></li>
         <li><b data-i18n="cr4_b">Licensed dentist in Brazil</b><span data-i18n="cr4">CRO-PR 31599 · aesthetic dentistry and facial harmonization.</span></li>
-        <li><b data-i18n="cr5_b">Published and recognized</b><span><span data-i18n="cr5">Her technique was featured in the Brazilian press</span> — <a href="https://gazetadanoticia.com.br/2025/04/16/dra-aline-colli-e-a-tecnica-resy-evolution-a-tecnica-que-esta-transformando-a-odontologia-estetica/" target="_blank" rel="noopener" data-i18n="cr5_link">read the article</a>.</span></li>
-        <li><b data-i18n="cr6_b">190k+ community</b><span data-i18n="cr6">An audience of patients and dentists following her cases, technique and teaching.</span></li>
+        <li><b data-i18n="cr5_b">Published article (author content)</b><span><span data-i18n="cr5">An article about her technique was published in Brazil in 2025 as author-responsibility content, not independent editorial coverage</span> — <a href="https://gazetadanoticia.com.br/2025/04/16/dra-aline-colli-e-a-tecnica-resy-evolution-a-tecnica-que-esta-transformando-a-odontologia-estetica/" target="_blank" rel="noopener" data-i18n="cr5_link">read the article</a>.</span></li>
+        <li><b data-i18n="cr6_b">50+ professionals trained</b><span data-i18n="cr6">Dentists trained in Brazil in the Resy Evolution® technique through Colli Academy cohorts.</span></li>
       </ul>
       <div class="social">
         <a class="btn btn-navy" href="https://www.instagram.com/dra.alinecolli/" target="_blank" rel="noopener">@dra.alinecolli</a>
         <a class="btn btn-gold" href="https://www.instagram.com/colliacademy/" target="_blank" rel="noopener">@colliacademy</a>
       </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ABOUT DR ALINE / EVIDENCE -->
+<section id="evidence">
+  <div class="wrap">
+    <div class="sec-head reveal"><div>
+      <p class="eyebrow" data-i18n="ev_eyebrow">About Dr. Aline Colli</p>
+      <h2 data-i18n-html="ev_h2">A trajectory built in Brazil, <em>documented step by step.</em></h2>
+    </div><p class="lead" data-i18n="ev_lead">Before becoming a dentist, Dr. Aline Colli trained in dental prosthetics at Euro Prótese in Curitiba. That laboratory background shaped how she teaches dentists to see contour, texture and light.</p></div>
+    <ul class="timeline reveal">
+      <li><b data-i18n="tl1_y">Training</b><span><b data-i18n="tl1_b">Dental prosthetics — Euro Prótese, Curitiba</b><span data-i18n="tl1">Laboratory training before dental school, the foundation of her eye for anatomy and finish.</span></span></li>
+      <li><b>2019</b><span><b data-i18n="tl2_b">Dentistry degree — Universidade Positivo</b><span data-i18n="tl2">Graduated as a dentist in Curitiba, Brazil. Undergraduate research on 2D and 3D dental imaging supported by a CNPq scholarship.</span></span></li>
+      <li><b>2023</b><span><b data-i18n="tl3_b">Colli Academy founded in Brazil</b><span data-i18n="tl3">In-person cohorts training dentists in the Resy Evolution® technique; more than 50 professionals trained.</span></span></li>
+      <li><b>2026</b><span><b data-i18n="tl4_b">INBDE passed</b><span data-i18n="tl4">Passed the U.S. Integrated National Board Dental Examination (INBDE). This is a board examination result, not a U.S. dental license and not authorization to treat patients in the United States.</span></span></li>
+    </ul>
+    <div class="cards reveal" style="margin-top:44px">
+      <article class="card"><h3 data-i18n="rc_h">Research &amp; publications</h3>
+        <p data-i18n="rc_p">Co-authored articles with registered DOIs. Presented as corroboration of authorship; readers should consult the original publications.</p>
+        <ul>
+          <li><span data-i18n="rc1">Dental implants (2025)</span> — <a href="https://doi.org/10.36557/2009-3578.2025v11n2p9238-9248" target="_blank" rel="noopener">doi.org/10.36557/2009-3578.2025v11n2p9238-9248</a></li>
+          <li><span data-i18n="rc2">Nanobots in dentistry (2026)</span> — <a href="https://doi.org/10.36557/2009-3578.2026v12n1p150-162" target="_blank" rel="noopener">doi.org/10.36557/2009-3578.2026v12n1p150-162</a></li>
+        </ul></article>
+      <article class="card"><h3 data-i18n="rec_h">Recognition &amp; media</h3>
+        <ul>
+          <li data-i18n="rec1">Recognition by Curitiba City Council for contributions to cosmetic dentistry and professional education.</li>
+          <li data-i18n="rec2">CNPq scholarship for undergraduate research on 2D and 3D dental imaging.</li>
+          <li data-i18n="rec3">2025 article about the technique in Brazilian media, published as author-responsibility content — not independent editorial coverage.</li>
+          <li data-i18n="rec4">Licensed dentist in Brazil: CRO-PR 31599.</li>
+        </ul></article>
+      <article class="card"><h3 data-i18n="gi_h">Global impact, in verifiable numbers</h3>
+        <ul>
+          <li data-i18n="gi1">50+ professionals trained in Brazil in Resy Evolution®.</li>
+          <li data-i18n="gi2">In-person cohorts with certification in Curitiba, Brazil.</li>
+          <li data-i18n="gi3">U.S. training planned for Orlando and Miami, Florida, in English, Portuguese and Spanish.</li>
+          <li data-i18n="gi4">Clinical cases shown on this site were performed in Brazil; the U.S. focus is professional education only, with no patient treatment.</li>
+        </ul></article>
+    </div>
+  </div>
+</section>
+
+<!-- US EXPANSION -->
+<section id="expansion" style="background:var(--paper2)">
+  <div class="wrap">
+    <div class="sec-head reveal"><div>
+      <p class="eyebrow" data-i18n="ex_eyebrow">U.S. expansion</p>
+      <h2 data-i18n-html="ex_h2">What exists, and <em>what is planned.</em></h2>
+    </div><p class="lead" data-i18n="ex_lead">Colli Academy Business Training Corp is the Florida company created for the Academy's U.S. presence, led by Dr. Aline Colli. Its mission is professional education for dentists — not clinical care.</p></div>
+    <div class="cards reveal">
+      <article class="card"><h3 data-i18n="ex1_h">Already established</h3><ul>
+        <li data-i18n="ex1_1">Colli Academy training institute operating in Brazil since 2023.</li>
+        <li data-i18n="ex1_2">Florida company: Colli Academy Business Training Corp.</li>
+        <li data-i18n="ex1_3">U.S. phone line and interest list open.</li></ul></article>
+      <article class="card"><h3 data-i18n="ex2_h">Planned, not yet open</h3><ul>
+        <li data-i18n="ex2_1">First in-person cohorts in Orlando and Miami, Florida.</li>
+        <li data-i18n="ex2_2">Hands-on practice on dental models and mannequins, in classroom groups.</li>
+        <li data-i18n="ex2_3">Dates, venue, tuition and any CE status to be announced in writing before enrollment.</li></ul></article>
+      <article class="card"><h3 data-i18n="ex3_h">Clear boundaries</h3><ul>
+        <li data-i18n="ex3_1">No dental treatment of patients in the United States.</li>
+        <li data-i18n="ex3_2">No enrollment or payment accepted at this time.</li>
+        <li data-i18n="ex3_3">Eligibility and scope of practice vary by state and are confirmed before enrollment.</li></ul></article>
     </div>
   </div>
 </section>
@@ -594,6 +673,30 @@ footer p{font-size:.88rem;margin:10px 0 0;max-width:340px}
 
 <script>
 var PT = {
+  nav_evidence:"Evidências",
+  ev_eyebrow:"Sobre a Dra. Aline Colli", ev_h2:"Uma trajetória construída no Brasil, <em>documentada passo a passo.</em>",
+  ev_lead:"Antes de se formar dentista, a Dra. Aline Colli estudou prótese dentária na Euro Prótese, em Curitiba. Essa base de laboratório moldou a forma como ela ensina dentistas a enxergar contorno, textura e luz.",
+  tl1_y:"Formação", tl1_b:"Prótese dentária — Euro Prótese, Curitiba", tl1:"Formação de laboratório antes da faculdade de odontologia, base do olhar para anatomia e acabamento.",
+  tl2_b:"Odontologia — Universidade Positivo", tl2:"Formada dentista em Curitiba. Pesquisa de graduação em imagem odontológica 2D e 3D com bolsa do CNPq.",
+  tl3_b:"Colli Academy fundada no Brasil", tl3:"Turmas presenciais formando dentistas na técnica Resy Evolution®; mais de 50 profissionais formados.",
+  tl4_b:"INBDE aprovado", tl4:"Aprovada no Integrated National Board Dental Examination (INBDE) dos EUA. É resultado de exame de board, não licença odontológica americana nem autorização para atender pacientes nos Estados Unidos.",
+  rc_h:"Pesquisa e publicações", rc_p:"Artigos em coautoria com DOI registrado. Apresentados como corroboração de autoria; consulte as publicações originais.",
+  rc1:"Implantes dentários (2025)", rc2:"Nanorrobôs na odontologia (2026)",
+  rec_h:"Reconhecimento e mídia",
+  rec1:"Reconhecimento da Câmara Municipal de Curitiba por contribuições à odontologia estética e à educação profissional.",
+  rec2:"Bolsa do CNPq para pesquisa de graduação em imagem odontológica 2D e 3D.",
+  rec3:"Artigo de 2025 sobre a técnica na mídia brasileira, publicado como conteúdo de responsabilidade do autor — não cobertura editorial independente.",
+  rec4:"Dentista licenciada no Brasil: CRO-PR 31599.",
+  gi_h:"Impacto, em números verificáveis",
+  gi1:"Mais de 50 profissionais formados no Brasil em Resy Evolution®.",
+  gi2:"Turmas presenciais com certificação em Curitiba, Brasil.",
+  gi3:"Treinamento nos EUA planejado para Orlando e Miami, Flórida, em inglês, português e espanhol.",
+  gi4:"Os casos clínicos deste site foram realizados no Brasil; o foco nos EUA é só educação profissional, sem atendimento a pacientes.",
+  ex_eyebrow:"Expansão nos EUA", ex_h2:"O que existe e <em>o que é projeto.</em>",
+  ex_lead:"A Colli Academy Business Training Corp é a empresa da Flórida criada para a presença da Academy nos EUA, liderada pela Dra. Aline Colli. A missão é educação profissional para dentistas — não atendimento clínico.",
+  ex1_h:"Já estabelecido", ex1_1:"Instituto Colli Academy operando no Brasil desde 2023.", ex1_2:"Empresa na Flórida: Colli Academy Business Training Corp.", ex1_3:"Telefone nos EUA e lista de interesse abertos.",
+  ex2_h:"Planejado, ainda não aberto", ex2_1:"Primeiras turmas presenciais em Orlando e Miami, Flórida.", ex2_2:"Prática em modelos dentais e manequins, em turmas de sala de aula.", ex2_3:"Datas, local, investimento e eventual status de CE serão anunciados por escrito antes da matrícula.",
+  ex3_h:"Limites claros", ex3_1:"Sem tratamento odontológico de pacientes nos Estados Unidos.", ex3_2:"Nenhuma matrícula ou pagamento aceito neste momento.", ex3_3:"Elegibilidade e escopo de atuação variam por estado e são confirmados antes da matrícula.",
   nav_about:"A Academy", nav_method:"O Método", nav_results:"Resultados", nav_founder:"Fundadora", nav_programs:"Programas nos EUA", nav_faq:"Dúvidas", nav_cta:"Entrar na lista de interesse",
   hero_status:"Programa nos EUA em desenvolvimento — matrículas ainda não abertas",
   hero_eyebrow:"Colli Academy · Estados Unidos",
@@ -603,8 +706,8 @@ var PT = {
   hero_phone_label:"Telefone nos EUA", hero_langs:"Treinamento planejado em inglês, português e espanhol",
   hero_badge:"Fundadora da Colli Academy e criadora da Resy Evolution® — técnica autoral baseada em naturalidade, biotipo facial, mínima invasividade e durabilidade.",
   trust1_b:"Marca registrada", trust1:"Colli Academy® registrada no Brasil (INPI) para educação",
-  trust2_b:"Empresa na Flórida", trust2:"Colli Academy Business Training Corp, ativa na Flórida",
-  trust3:"seguidores acompanhando o trabalho da Dra. Aline Colli",
+  trust2_b:"Empresa na Flórida", trust2:"Colli Academy Business Training Corp, Flórida",
+  trust3:"profissionais formados no Brasil na técnica Resy Evolution®",
   trust4:"programas planejados em três idiomas",
   v1_b:"Luz", v1:"o jogo natural da luz em cada sorriso",
   v2_b:"Tecnologia", v2:"planejamento digital e materiais modernos",
@@ -635,11 +738,11 @@ var PT = {
   founder_caption:"Dra. Aline Colli — fundadora da Colli Academy, criadora da Resy Evolution®.",
   founder_lead:"Cirurgiã-dentista e educadora brasileira. Depois de construir uma clínica e um instituto de formação de referência em Curitiba, hoje lidera a expansão da Colli Academy para os Estados Unidos — levando consigo uma técnica, um currículo e uma comunidade de dentistas.",
   cr1_b:"Criadora da Resy Evolution®", cr1:"Técnica autoral de lentes em resina, ensinada nos cursos e palestras da Colli Academy.",
-  cr2_b:"Fundadora da Colli Academy e da Clínica Viotto Curitiba", cr2:"À frente de uma clínica de odontologia estética de alto padrão e do instituto que forma dentistas no seu método.",
+  cr2_b:"Fundadora da Colli Academy (Brasil, 2023)", cr2:"Fundadora e diretora acadêmica do instituto que forma dentistas no seu método.",
   cr3_b:"Titular de marca registrada", cr3:"Colli Academy® registrada no INPI para serviços de educação.",
   cr4_b:"Dentista licenciada no Brasil", cr4:"CRO-PR 31599 · odontologia estética e harmonização facial.",
-  cr5_b:"Publicada e reconhecida", cr5:"Sua técnica foi destaque na imprensa brasileira", cr5_link:"leia a matéria",
-  cr6_b:"Comunidade de 190 mil+", cr6:"Um público de pacientes e dentistas que acompanha seus casos, sua técnica e seu ensino.",
+  cr5_b:"Artigo publicado (conteúdo do autor)", cr5:"Um artigo sobre sua técnica foi publicado no Brasil em 2025 como conteúdo de responsabilidade do autor, não cobertura editorial independente", cr5_link:"leia a matéria",
+  cr6_b:"Mais de 50 profissionais formados", cr6:"Dentistas formados no Brasil na técnica Resy Evolution® em turmas da Colli Academy.",
   programs_eyebrow:"Programas planejados nos EUA", programs_h2:"Formação desenhada para a <em>prática americana.</em>",
   programs_lead:"O currículo da Academy está sendo adaptado para os Estados Unidos. Os programas abaixo são planejados — conteúdo final, datas e locais serão anunciados no lançamento.",
   tag_flag:"Carro-chefe · Planejado", tag_planned:"Planejado", tag_planned2:"Planejado",
@@ -694,6 +797,30 @@ var PT = {
   sticky:"Entrar na lista de interesse"
 };
 var ES = {
+  nav_evidence:"Evidencia",
+  ev_eyebrow:"Sobre la Dra. Aline Colli", ev_h2:"Una trayectoria construida en Brasil, <em>documentada paso a paso.</em>",
+  ev_lead:"Antes de graduarse como dentista, la Dra. Aline Colli estudió prótesis dental en Euro Prótese, en Curitiba. Esa base de laboratorio moldeó su forma de enseñar a ver contorno, textura y luz.",
+  tl1_y:"Formación", tl1_b:"Prótesis dental — Euro Prótese, Curitiba", tl1:"Formación de laboratorio antes de la facultad de odontología, base de su mirada para anatomía y acabado.",
+  tl2_b:"Odontología — Universidade Positivo", tl2:"Graduada como dentista en Curitiba. Investigación de grado en imagen odontológica 2D y 3D con beca del CNPq.",
+  tl3_b:"Colli Academy fundada en Brasil", tl3:"Grupos presenciales formando dentistas en la técnica Resy Evolution®; más de 50 profesionales formados.",
+  tl4_b:"INBDE aprobado", tl4:"Aprobó el Integrated National Board Dental Examination (INBDE) de EE. UU. Es un resultado de examen, no una licencia odontológica estadounidense ni autorización para tratar pacientes en Estados Unidos.",
+  rc_h:"Investigación y publicaciones", rc_p:"Artículos en coautoría con DOI registrado. Presentados como corroboración de autoría; consulte las publicaciones originales.",
+  rc1:"Implantes dentales (2025)", rc2:"Nanorrobots en odontología (2026)",
+  rec_h:"Reconocimiento y medios",
+  rec1:"Reconocimiento de la Cámara Municipal de Curitiba por contribuciones a la odontología estética y la educación profesional.",
+  rec2:"Beca del CNPq para investigación de grado en imagen odontológica 2D y 3D.",
+  rec3:"Artículo de 2025 sobre la técnica en medios brasileños, publicado como contenido de responsabilidad del autor — no cobertura editorial independiente.",
+  rec4:"Dentista licenciada en Brasil: CRO-PR 31599.",
+  gi_h:"Impacto, en números verificables",
+  gi1:"Más de 50 profesionales formados en Brasil en Resy Evolution®.",
+  gi2:"Grupos presenciales con certificación en Curitiba, Brasil.",
+  gi3:"Formación en EE. UU. planeada para Orlando y Miami, Florida, en inglés, portugués y español.",
+  gi4:"Los casos clínicos de este sitio se realizaron en Brasil; el foco en EE. UU. es solo educación profesional, sin tratamiento de pacientes.",
+  ex_eyebrow:"Expansión en EE. UU.", ex_h2:"Lo que existe y <em>lo que es proyecto.</em>",
+  ex_lead:"Colli Academy Business Training Corp es la empresa de Florida creada para la presencia de la Academy en EE. UU., liderada por la Dra. Aline Colli. Su misión es la educación profesional para dentistas — no la atención clínica.",
+  ex1_h:"Ya establecido", ex1_1:"Instituto Colli Academy operando en Brasil desde 2023.", ex1_2:"Empresa en Florida: Colli Academy Business Training Corp.", ex1_3:"Teléfono en EE. UU. y lista de interés abiertos.",
+  ex2_h:"Planeado, aún no abierto", ex2_1:"Primeros grupos presenciales en Orlando y Miami, Florida.", ex2_2:"Práctica en modelos dentales y maniquíes, en grupos de aula.", ex2_3:"Fechas, lugar, inversión y eventual estado de CE se anunciarán por escrito antes de la inscripción.",
+  ex3_h:"Límites claros", ex3_1:"Sin tratamiento dental de pacientes en los Estados Unidos.", ex3_2:"No se aceptan inscripciones ni pagos en este momento.", ex3_3:"La elegibilidad y el alcance de práctica varían por estado y se confirman antes de la inscripción.",
   nav_about:"La Academy", nav_method:"El Método", nav_results:"Resultados", nav_founder:"Fundadora", nav_programs:"Programas en EE. UU.", nav_faq:"Preguntas", nav_cta:"Unirme a la lista de interés",
   hero_status:"Programa en EE. UU. en desarrollo — inscripciones aún no abiertas",
   hero_eyebrow:"Colli Academy · Estados Unidos",
@@ -703,8 +830,8 @@ var ES = {
   hero_phone_label:"Teléfono en EE. UU.", hero_langs:"Formación planeada en inglés, portugués y español",
   hero_badge:"Fundadora de Colli Academy y creadora de Resy Evolution® — una técnica de autor basada en naturalidad, biotipo facial, mínima invasividad y durabilidad.",
   trust1_b:"Marca registrada", trust1:"Colli Academy® registrada en Brasil (INPI) para educación",
-  trust2_b:"Corporación en Florida", trust2:"Colli Academy Business Training Corp, activa en Florida",
-  trust3:"seguidores del trabajo de la Dra. Aline Colli",
+  trust2_b:"Corporación en Florida", trust2:"Colli Academy Business Training Corp, Florida",
+  trust3:"profesionales formados en Brasil en la técnica Resy Evolution®",
   trust4:"programas planeados en tres idiomas",
   v1_b:"Luz", v1:"el juego natural de la luz en cada sonrisa",
   v2_b:"Tecnología", v2:"planificación digital y materiales modernos",
@@ -735,11 +862,11 @@ var ES = {
   founder_caption:"Dra. Aline Colli — fundadora de Colli Academy, creadora de Resy Evolution®.",
   founder_lead:"Odontóloga estética y educadora brasileña. Tras construir una clínica y un instituto de formación de referencia en Curitiba, hoy lidera la expansión de Colli Academy a los Estados Unidos — llevando consigo una técnica, un currículo y una comunidad de dentistas.",
   cr1_b:"Creadora de Resy Evolution®", cr1:"Técnica de autor de carillas de resina, enseñada en los cursos y conferencias de Colli Academy.",
-  cr2_b:"Fundadora de Colli Academy y Clínica Viotto Curitiba", cr2:"Al frente de una clínica de odontología estética de alto nivel y del instituto que forma dentistas en su método.",
+  cr2_b:"Fundadora de Colli Academy (Brasil, 2023)", cr2:"Fundadora y directora académica del instituto que forma dentistas en su método.",
   cr3_b:"Titular de marca registrada", cr3:"Colli Academy® registrada ante el INPI de Brasil para servicios de educación.",
   cr4_b:"Dentista licenciada en Brasil", cr4:"CRO-PR 31599 · odontología estética y armonización facial.",
-  cr5_b:"Publicada y reconocida", cr5:"Su técnica fue destacada en la prensa brasileña", cr5_link:"leer el artículo",
-  cr6_b:"Comunidad de 190 mil+", cr6:"Una audiencia de pacientes y dentistas que sigue sus casos, su técnica y su enseñanza.",
+  cr5_b:"Artículo publicado (contenido del autor)", cr5:"Un artículo sobre su técnica se publicó en Brasil en 2025 como contenido de responsabilidad del autor, no cobertura editorial independiente", cr5_link:"leer el artículo",
+  cr6_b:"Más de 50 profesionales formados", cr6:"Dentistas formados en Brasil en la técnica Resy Evolution® en grupos de Colli Academy.",
   programs_eyebrow:"Programas planeados en EE. UU.", programs_h2:"Formación diseñada para la <em>práctica estadounidense.</em>",
   programs_lead:"El currículo de la Academy se está adaptando para los Estados Unidos. Los programas siguientes están planeados — el contenido final, las fechas y los lugares se anunciarán en el lanzamiento.",
   tag_flag:"Insignia · Planeado", tag_planned:"Planeado", tag_planned2:"Planeado",
